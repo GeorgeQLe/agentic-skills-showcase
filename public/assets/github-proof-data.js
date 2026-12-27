@@ -1,13 +1,13 @@
 window.SKILLS_SHOWCASE_GITHUB_PROOF_DATA = {
   "schemaVersion": "skills-catalog.v1",
-  "generatedAt": "2026-06-29T17:15:46.761Z",
-  "sourceCommit": "b7c0775bc8b3b87e53942e589ede3eb428065b47",
-  "sourceFingerprint": "057a4d184b9970a70e4f898941971c2ea2d23354aa4e253cfa3786f5c60714e1",
-  "sourceCount": 453,
+  "generatedAt": "2026-08-23T04:07:36.628Z",
+  "sourceCommit": "ef2b510648d2e2ab82b09fc037d27e3c3d4249b6",
+  "sourceFingerprint": "1b82bd3db4761b62fe6cadb172d9c46100fbe44b04aef1b0bd9c2d3974f08caa",
+  "sourceCount": 459,
   "repository": {
     "remote_url": "https://github.com/GeorgeQLe/agentic-skills.git",
     "url": "https://github.com/GeorgeQLe/agentic-skills",
-    "branch": "master",
+    "branch": "chore/25-stable-1.0-distribution-cleanup",
     "ref_policy": "Consumers should pin SKILLS_REPO_REF to a tag or commit SHA for releases and deployments."
   },
   "proofArtifacts": [
@@ -87,14 +87,14 @@ window.SKILLS_SHOWCASE_GITHUB_PROOF_DATA = {
     }
   ],
   "recentHistoryEntries": [
-    "2026-06-29 - Simplify BIP platform setup and exhaustive phase drafts",
-    "2026-06-29 - Publish current source release from 0.1.16 metadata",
-    "2026-06-29 — Add publish dirty-tree override",
-    "2026-06-29 — Fix ship-end BIP post suggestions",
-    "2026-06-28 — Ship-end 0.1.15 release closeout",
-    "2026-06-28 — Tighten BIP agent compliance",
-    "2026-06-28 — YouTube prelaunch A/B test and URL ledger",
-    "2026-06-28 — Publish retry after web auth failure"
+    "2026-08-24 - Stable 1.0 distribution boundary audit",
+    "2026-08-13 - Stable 1.0 distribution cleanup intake",
+    "2026-08-13 - AFPS 2.0 foundation and YouTube launch trio reconciliation",
+    "2026-08-12 - PR #18 uninstall review remediation and merge",
+    "2026-07-27 - YouTube prelaunch Stage 2.5 thumbnail generation",
+    "2026-07-12 - GitHub delivery Phase 3 provisioning and verification",
+    "2026-07-12 - GitHub delivery Phase 2 orchestrator migration",
+    "2026-07-12 - Codex accountable multi-agent lifecycle"
   ],
   "boundaries": [
     "agentic-skills owns canonical skills/package source and versioned export artifacts.",

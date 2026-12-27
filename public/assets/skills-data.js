@@ -1,877 +1,13 @@
 window.SKILLS_SHOWCASE_DATA = {
   "schemaVersion": "skills-catalog.v1",
-  "generatedAt": "2026-06-29T17:15:46.712Z",
-  "sourceCommit": "b7c0775bc8b3b87e53942e589ede3eb428065b47",
-  "sourceFingerprint": "057a4d184b9970a70e4f898941971c2ea2d23354aa4e253cfa3786f5c60714e1",
-  "sourceCount": 453,
-  "skillCount": 411,
-  "packCount": 42,
+  "generatedAt": "2026-08-23T04:07:36.531Z",
+  "sourceCommit": "ef2b510648d2e2ab82b09fc037d27e3c3d4249b6",
+  "sourceFingerprint": "1b82bd3db4761b62fe6cadb172d9c46100fbe44b04aef1b0bd9c2d3974f08caa",
+  "sourceCount": 459,
+  "skillCount": 415,
+  "packCount": 40,
   "packageManifest": null,
   "skills": [
-    {
-      "id": "base-claude-afps-status",
-      "name": "afps-status",
-      "title": "Afps Status",
-      "description": "Summarize AFPS product-workflow progress from existing artifacts and recommend the next concrete skill command",
-      "type": "analysis",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.9",
-      "requiredConventions": [
-        "alignment-page"
-      ],
-      "argumentHint": "[optional project path, product path, or focus]",
-      "platform": "claude",
-      "command": "/afps-status",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/afps-status/SKILL.md",
-      "mirrorKey": "afps-status",
-      "tags": [
-        "afps",
-        "analysis",
-        "base",
-        "claude",
-        "status"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-css-transitions",
-      "name": "css-transitions",
-      "title": "Css Transitions",
-      "description": "CSS transitions and keyframe animation guardrails — transition/animation properties, will-change, class-based sequencing",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": null,
-      "platform": "claude",
-      "command": "/css-transitions",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/animation-design-planner/frameworks/css-transitions/SKILL.md",
-      "mirrorKey": "css-transitions",
-      "tags": [
-        "base",
-        "claude",
-        "css",
-        "planning",
-        "transitions"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-gsap",
-      "name": "gsap",
-      "title": "Gsap",
-      "description": "GSAP-specific animation guardrails — timeline composition, overwrite modes, ScrollTrigger pinning/scrub, cleanup on unmount",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": null,
-      "platform": "claude",
-      "command": "/gsap",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/animation-design-planner/frameworks/gsap/SKILL.md",
-      "mirrorKey": "gsap",
-      "tags": [
-        "base",
-        "claude",
-        "gsap",
-        "planning"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-motion-framer",
-      "name": "motion-framer",
-      "title": "Motion Framer",
-      "description": "Motion/Framer-specific implementation guardrails — AnimatePresence placement, sequencing modes, LayoutGroup, layout animation boundaries",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": null,
-      "platform": "claude",
-      "command": "/motion-framer",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/animation-design-planner/frameworks/motion-framer/SKILL.md",
-      "mirrorKey": "motion-framer",
-      "tags": [
-        "base",
-        "claude",
-        "framer",
-        "motion",
-        "planning"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-threejs",
-      "name": "threejs",
-      "title": "Threejs",
-      "description": "Three.js/R3F animation guardrails — useFrame loop, tween libraries, shader-based animation, render-loop timing",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": null,
-      "platform": "claude",
-      "command": "/threejs",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/animation-design-planner/frameworks/threejs/SKILL.md",
-      "mirrorKey": "threejs",
-      "tags": [
-        "base",
-        "claude",
-        "planning",
-        "threejs"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-web-animations-api",
-      "name": "web-animations-api",
-      "title": "Web Animations Api",
-      "description": "Web Animations API guardrails — Element.animate(), Animation object lifecycle, commitStyles, polyfill considerations",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": null,
-      "platform": "claude",
-      "command": "/web-animations-api",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/animation-design-planner/frameworks/web-animations-api/SKILL.md",
-      "mirrorKey": "web-animations-api",
-      "tags": [
-        "animations",
-        "api",
-        "base",
-        "claude",
-        "planning",
-        "web"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-animation-design-planner",
-      "name": "animation-design-planner",
-      "title": "Animation Design Planner",
-      "description": "Plan interactive UI animations before implementation with visible motion contracts, lifecycle ownership, accessibility/performance guardrails, and proof gates",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": "prototype",
-      "version": "v0.1",
-      "requiredConventions": [
-        "alignment-page"
-      ],
-      "argumentHint": "[component, interaction, animation bug, or motion brief]",
-      "platform": "claude",
-      "command": "/animation-design-planner",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/animation-design-planner/SKILL.md",
-      "mirrorKey": "animation-design-planner",
-      "tags": [
-        "animation",
-        "base",
-        "claude",
-        "design",
-        "planner",
-        "planning"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-autoresearch-prep",
-      "name": "autoresearch-prep",
-      "title": "Autoresearch Prep",
-      "description": "Scaffold a program.md for /autoresearch by auto-detecting codebase signals and interviewing for what can't be inferred",
-      "type": "planning",
-      "contextIntake": "scoped",
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": "[output-path]",
-      "platform": "claude",
-      "command": "/autoresearch-prep",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/autoresearch-prep/SKILL.md",
-      "mirrorKey": "autoresearch-prep",
-      "tags": [
-        "autoresearch",
-        "base",
-        "claude",
-        "planning",
-        "prep"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-autoresearch",
-      "name": "autoresearch",
-      "title": "Autoresearch",
-      "description": "Autonomous experiment loop — iteratively mutate code, measure a metric, keep only improvements (hill-climbing ratchet)",
-      "type": "orchestrator",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": "[path/to/program.md]",
-      "platform": "claude",
-      "command": "/autoresearch",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/autoresearch/SKILL.md",
-      "mirrorKey": "autoresearch",
-      "tags": [
-        "autoresearch",
-        "base",
-        "claude",
-        "orchestrator"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-codebase-status",
-      "name": "codebase-status",
-      "title": "Codebase Status",
-      "description": "Report what a repository is, what recent conversation history says about it, current application status, and outstanding work",
-      "type": "analysis",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.11",
-      "requiredConventions": [],
-      "argumentHint": "[optional repo path, focus, or --no-history]",
-      "platform": "claude",
-      "command": "/codebase-status",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/codebase-status/SKILL.md",
-      "mirrorKey": "codebase-status",
-      "tags": [
-        "analysis",
-        "base",
-        "claude",
-        "codebase",
-        "status"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-create-alignment-page",
-      "name": "create-alignment-page",
-      "title": "Create Alignment Page",
-      "description": "Create or amend a portable HTML alignment review page in a target repo using bundled conventions and skillpacks alignment commands",
-      "type": "ops",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.2",
-      "requiredConventions": [
-        "alignment-page"
-      ],
-      "argumentHint": "<skill-or-topic> [target artifact or repo path]",
-      "platform": "claude",
-      "command": "/create-alignment-page",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/create-alignment-page/SKILL.md",
-      "mirrorKey": "create-alignment-page",
-      "tags": [
-        "alignment",
-        "base",
-        "claude",
-        "create",
-        "ops",
-        "page"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-fork-idea-branch",
-      "name": "fork-idea-branch",
-      "title": "Fork Idea Branch",
-      "description": "Split an idea or active research path into two or more new research product-path stubs after alignment approval; preserves the source path by default and archives it only when --archive is passed",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.1",
-      "requiredConventions": [
-        "alignment-page"
-      ],
-      "argumentHint": "[branch/product-path specs...] [--source <path-id>] [--from <skill>] [--archive] [--reuse <artifact-types>]",
-      "platform": "claude",
-      "command": "/fork-idea-branch",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/fork-idea-branch/SKILL.md",
-      "mirrorKey": "fork-idea-branch",
-      "tags": [
-        "base",
-        "branch",
-        "claude",
-        "fork",
-        "idea",
-        "planning"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-idea-scope-brief",
-      "name": "idea-scope-brief",
-      "title": "Idea Scope Brief",
-      "description": "Shape a rough product or project idea into a scoped brief before customer discovery, market research, specifications, UX, UI, or implementation planning",
-      "type": "planning",
-      "contextIntake": "deep",
-      "visualTier": null,
-      "version": "v0.19",
-      "requiredConventions": [
-        "alignment-page",
-        "interrogation-page"
-      ],
-      "argumentHint": "[optional rough idea, product thought, or product-path scope]",
-      "platform": "claude",
-      "command": "/idea-scope-brief",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/idea-scope-brief/SKILL.md",
-      "mirrorKey": "idea-scope-brief",
-      "tags": [
-        "base",
-        "brief",
-        "claude",
-        "idea",
-        "planning",
-        "scope"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-init-agentic-skills",
-      "name": "init-agentic-skills",
-      "title": "Init Agentic Skills",
-      "description": "Make the base agentic-skills available in a project by installing them project-local with npx skillpacks init, report and fix skill-install drift, clean up legacy user-home installs, and run guided setup for project-local domain packs. Use when Claude needs to enable base skills for a project, repair stale installs, confirm initialization status, remove old global installs, or set up and route domain packs.",
-      "type": "ops",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.12",
-      "requiredConventions": [],
-      "argumentHint": "[init|status|doctor|refresh|uninstall-global]",
-      "platform": "claude",
-      "command": "/init-agentic-skills",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/init-agentic-skills/SKILL.md",
-      "mirrorKey": "init-agentic-skills",
-      "tags": [
-        "agentic",
-        "base",
-        "claude",
-        "init",
-        "ops",
-        "skills"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-provision-agentic-config",
-      "name": "provision-agentic-config",
-      "title": "Provision Agentic Config",
-      "description": "Provision workflow orchestration and agent conventions into project CLAUDE.md and AGENTS.md",
-      "type": "ops",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.13",
-      "requiredConventions": [
-        "alignment-page"
-      ],
-      "argumentHint": null,
-      "platform": "claude",
-      "command": "/provision-agentic-config",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/provision-agentic-config/SKILL.md",
-      "mirrorKey": "provision-agentic-config",
-      "tags": [
-        "agentic",
-        "base",
-        "claude",
-        "config",
-        "ops",
-        "provision"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-claude-skills",
-      "name": "skills",
-      "title": "Skills",
-      "description": "Browse and search all available skills, grouped by workflow stage or activity type",
-      "type": "ops",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.9",
-      "requiredConventions": [],
-      "argumentHint": "[list | types | search <keyword>]",
-      "platform": "claude",
-      "command": "/skills",
-      "scope": "base",
-      "pack": null,
-      "path": "base/claude/skills/SKILL.md",
-      "mirrorKey": "skills",
-      "tags": [
-        "base",
-        "claude",
-        "ops",
-        "skills"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-afps-status",
-      "name": "afps-status",
-      "title": "Afps Status",
-      "description": "Summarize AFPS product-workflow progress from existing artifacts and recommend the next concrete skill command",
-      "type": "analysis",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.9",
-      "requiredConventions": [
-        "alignment-page"
-      ],
-      "argumentHint": "[optional project path, product path, or focus]",
-      "platform": "codex",
-      "command": "$afps-status",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/afps-status/SKILL.md",
-      "mirrorKey": "afps-status",
-      "tags": [
-        "afps",
-        "analysis",
-        "base",
-        "codex",
-        "status"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-css-transitions",
-      "name": "css-transitions",
-      "title": "Css Transitions",
-      "description": "CSS transitions and keyframe animation guardrails — transition/animation properties, will-change, class-based sequencing",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": null,
-      "platform": "codex",
-      "command": "$css-transitions",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/animation-design-planner/frameworks/css-transitions/SKILL.md",
-      "mirrorKey": "css-transitions",
-      "tags": [
-        "base",
-        "codex",
-        "css",
-        "planning",
-        "transitions"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-gsap",
-      "name": "gsap",
-      "title": "Gsap",
-      "description": "GSAP-specific animation guardrails — timeline composition, overwrite modes, ScrollTrigger pinning/scrub, cleanup on unmount",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": null,
-      "platform": "codex",
-      "command": "$gsap",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/animation-design-planner/frameworks/gsap/SKILL.md",
-      "mirrorKey": "gsap",
-      "tags": [
-        "base",
-        "codex",
-        "gsap",
-        "planning"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-motion-framer",
-      "name": "motion-framer",
-      "title": "Motion Framer",
-      "description": "Motion/Framer-specific implementation guardrails — AnimatePresence placement, sequencing modes, LayoutGroup, layout animation boundaries",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": null,
-      "platform": "codex",
-      "command": "$motion-framer",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/animation-design-planner/frameworks/motion-framer/SKILL.md",
-      "mirrorKey": "motion-framer",
-      "tags": [
-        "base",
-        "codex",
-        "framer",
-        "motion",
-        "planning"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-threejs",
-      "name": "threejs",
-      "title": "Threejs",
-      "description": "Three.js/R3F animation guardrails — useFrame loop, tween libraries, shader-based animation, render-loop timing",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": null,
-      "platform": "codex",
-      "command": "$threejs",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/animation-design-planner/frameworks/threejs/SKILL.md",
-      "mirrorKey": "threejs",
-      "tags": [
-        "base",
-        "codex",
-        "planning",
-        "threejs"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-web-animations-api",
-      "name": "web-animations-api",
-      "title": "Web Animations Api",
-      "description": "Web Animations API guardrails — Element.animate(), Animation object lifecycle, commitStyles, polyfill considerations",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": null,
-      "platform": "codex",
-      "command": "$web-animations-api",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/animation-design-planner/frameworks/web-animations-api/SKILL.md",
-      "mirrorKey": "web-animations-api",
-      "tags": [
-        "animations",
-        "api",
-        "base",
-        "codex",
-        "planning",
-        "web"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-animation-design-planner",
-      "name": "animation-design-planner",
-      "title": "Animation Design Planner",
-      "description": "Plan interactive UI animations before implementation with visible motion contracts, lifecycle ownership, accessibility/performance guardrails, and proof gates",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": "prototype",
-      "version": "v0.1",
-      "requiredConventions": [
-        "alignment-page"
-      ],
-      "argumentHint": "[component, interaction, animation bug, or motion brief]",
-      "platform": "codex",
-      "command": "$animation-design-planner",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/animation-design-planner/SKILL.md",
-      "mirrorKey": "animation-design-planner",
-      "tags": [
-        "animation",
-        "base",
-        "codex",
-        "design",
-        "planner",
-        "planning"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-autoresearch-prep",
-      "name": "autoresearch-prep",
-      "title": "Autoresearch Prep",
-      "description": "Scaffold a program.md for $autoresearch by auto-detecting codebase signals and interviewing for what can't be inferred",
-      "type": "planning",
-      "contextIntake": "scoped",
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": "[output-path]",
-      "platform": "codex",
-      "command": "$autoresearch-prep",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/autoresearch-prep/SKILL.md",
-      "mirrorKey": "autoresearch-prep",
-      "tags": [
-        "autoresearch",
-        "base",
-        "codex",
-        "planning",
-        "prep"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-autoresearch",
-      "name": "autoresearch",
-      "title": "Autoresearch",
-      "description": "Autonomous experiment loop — iteratively mutate code, measure a metric, keep only improvements (hill-climbing ratchet)",
-      "type": "orchestrator",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": "[path/to/program.md]",
-      "platform": "codex",
-      "command": "$autoresearch",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/autoresearch/SKILL.md",
-      "mirrorKey": "autoresearch",
-      "tags": [
-        "autoresearch",
-        "base",
-        "codex",
-        "orchestrator"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-codebase-status",
-      "name": "codebase-status",
-      "title": "Codebase Status",
-      "description": "Report what a repository is, what recent conversation history says about it, current application status, and outstanding work",
-      "type": "analysis",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.11",
-      "requiredConventions": [],
-      "argumentHint": "[optional repo path, focus, or --no-history]",
-      "platform": "codex",
-      "command": "$codebase-status",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/codebase-status/SKILL.md",
-      "mirrorKey": "codebase-status",
-      "tags": [
-        "analysis",
-        "base",
-        "codebase",
-        "codex",
-        "status"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-create-alignment-page",
-      "name": "create-alignment-page",
-      "title": "Create Alignment Page",
-      "description": "Create or amend a portable HTML alignment review page in a target repo using bundled conventions and skillpacks alignment commands",
-      "type": "ops",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.2",
-      "requiredConventions": [
-        "alignment-page"
-      ],
-      "argumentHint": "<skill-or-topic> [target artifact or repo path]",
-      "platform": "codex",
-      "command": "$create-alignment-page",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/create-alignment-page/SKILL.md",
-      "mirrorKey": "create-alignment-page",
-      "tags": [
-        "alignment",
-        "base",
-        "codex",
-        "create",
-        "ops",
-        "page"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-fork-idea-branch",
-      "name": "fork-idea-branch",
-      "title": "Fork Idea Branch",
-      "description": "Split an idea or active research path into two or more new research product-path stubs after alignment approval; preserves the source path by default and archives it only when --archive is passed",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.1",
-      "requiredConventions": [
-        "alignment-page"
-      ],
-      "argumentHint": "[branch/product-path specs...] [--source <path-id>] [--from <skill>] [--archive] [--reuse <artifact-types>]",
-      "platform": "codex",
-      "command": "$fork-idea-branch",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/fork-idea-branch/SKILL.md",
-      "mirrorKey": "fork-idea-branch",
-      "tags": [
-        "base",
-        "branch",
-        "codex",
-        "fork",
-        "idea",
-        "planning"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-idea-scope-brief",
-      "name": "idea-scope-brief",
-      "title": "Idea Scope Brief",
-      "description": "Shape a rough product or project idea into a scoped brief before customer discovery, market research, specifications, UX, UI, or implementation planning",
-      "type": "planning",
-      "contextIntake": "deep",
-      "visualTier": null,
-      "version": "v0.19",
-      "requiredConventions": [
-        "alignment-page",
-        "interrogation-page"
-      ],
-      "argumentHint": "[optional rough idea, product thought, or product-path scope]",
-      "platform": "codex",
-      "command": "$idea-scope-brief",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/idea-scope-brief/SKILL.md",
-      "mirrorKey": "idea-scope-brief",
-      "tags": [
-        "base",
-        "brief",
-        "codex",
-        "idea",
-        "planning",
-        "scope"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-init-agentic-skills",
-      "name": "init-agentic-skills",
-      "title": "Init Agentic Skills",
-      "description": "Make the base agentic-skills available in a project by installing them project-local with npx skillpacks init, report and fix skill-install drift, clean up legacy user-home installs, and run guided setup for project-local domain packs. Use when Codex needs to enable base skills for a project, repair stale installs, confirm initialization status, remove old global installs, or set up and route domain packs.",
-      "type": "ops",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.12",
-      "requiredConventions": [],
-      "argumentHint": "[init|status|doctor|refresh|uninstall-global]",
-      "platform": "codex",
-      "command": "$init-agentic-skills",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/init-agentic-skills/SKILL.md",
-      "mirrorKey": "init-agentic-skills",
-      "tags": [
-        "agentic",
-        "base",
-        "codex",
-        "init",
-        "ops",
-        "skills"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-provision-agentic-config",
-      "name": "provision-agentic-config",
-      "title": "Provision Agentic Config",
-      "description": "Provision workflow orchestration and agent conventions into project CLAUDE.md and AGENTS.md",
-      "type": "ops",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.13",
-      "requiredConventions": [
-        "alignment-page"
-      ],
-      "argumentHint": null,
-      "platform": "codex",
-      "command": "$provision-agentic-config",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/provision-agentic-config/SKILL.md",
-      "mirrorKey": "provision-agentic-config",
-      "tags": [
-        "agentic",
-        "base",
-        "codex",
-        "config",
-        "ops",
-        "provision"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "base-codex-skills",
-      "name": "skills",
-      "title": "Skills",
-      "description": "Browse and search all available skills, grouped by workflow stage or activity type",
-      "type": "ops",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.9",
-      "requiredConventions": [],
-      "argumentHint": "[list | types | search <keyword>]",
-      "platform": "codex",
-      "command": "$skills",
-      "scope": "base",
-      "pack": null,
-      "path": "base/codex/skills/SKILL.md",
-      "mirrorKey": "skills",
-      "tags": [
-        "base",
-        "codex",
-        "ops",
-        "skills"
-      ],
-      "benchmarkEvidence": null
-    },
     {
       "id": "pack-agent-bridge-claude-delegate",
       "name": "delegate",
@@ -937,7 +73,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.13",
+      "version": "v0.14",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -992,7 +128,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.5",
+      "version": "v0.7",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -1021,7 +157,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.13",
+      "version": "v0.14",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -1076,7 +212,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.3",
+      "version": "v0.4",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -1106,7 +242,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "execution",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.4",
+      "version": "v0.5",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -1136,7 +272,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.3",
+      "version": "v0.4",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -1166,7 +302,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "execution",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.4",
+      "version": "v0.5",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -1465,6 +601,1140 @@ window.SKILLS_SHOWCASE_DATA = {
         "pack",
         "pages",
         "upgrade"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-afps-status",
+      "name": "afps-status",
+      "title": "Afps Status",
+      "description": "Summarize AFPS product-workflow progress from existing artifacts and recommend the next concrete skill command",
+      "type": "analysis",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.10",
+      "requiredConventions": [
+        "alignment-page"
+      ],
+      "argumentHint": "[optional project path, product path, or focus]",
+      "platform": "claude",
+      "command": "/afps-status",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/afps-status/SKILL.md",
+      "mirrorKey": "afps-status",
+      "tags": [
+        "afps",
+        "analysis",
+        "base",
+        "claude",
+        "status"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-css-transitions",
+      "name": "css-transitions",
+      "title": "Css Transitions",
+      "description": "CSS transitions and keyframe animation guardrails — transition/animation properties, will-change, class-based sequencing",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": null,
+      "platform": "claude",
+      "command": "/css-transitions",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/animation-design-planner/frameworks/css-transitions/SKILL.md",
+      "mirrorKey": "css-transitions",
+      "tags": [
+        "base",
+        "claude",
+        "css",
+        "planning",
+        "transitions"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-gsap",
+      "name": "gsap",
+      "title": "Gsap",
+      "description": "GSAP-specific animation guardrails — timeline composition, overwrite modes, ScrollTrigger pinning/scrub, cleanup on unmount",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": null,
+      "platform": "claude",
+      "command": "/gsap",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/animation-design-planner/frameworks/gsap/SKILL.md",
+      "mirrorKey": "gsap",
+      "tags": [
+        "base",
+        "claude",
+        "gsap",
+        "planning"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-motion-framer",
+      "name": "motion-framer",
+      "title": "Motion Framer",
+      "description": "Motion/Framer-specific implementation guardrails — AnimatePresence placement, sequencing modes, LayoutGroup, layout animation boundaries",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": null,
+      "platform": "claude",
+      "command": "/motion-framer",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/animation-design-planner/frameworks/motion-framer/SKILL.md",
+      "mirrorKey": "motion-framer",
+      "tags": [
+        "base",
+        "claude",
+        "framer",
+        "motion",
+        "planning"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-threejs",
+      "name": "threejs",
+      "title": "Threejs",
+      "description": "Three.js/R3F animation guardrails — useFrame loop, tween libraries, shader-based animation, render-loop timing",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": null,
+      "platform": "claude",
+      "command": "/threejs",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/animation-design-planner/frameworks/threejs/SKILL.md",
+      "mirrorKey": "threejs",
+      "tags": [
+        "base",
+        "claude",
+        "planning",
+        "threejs"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-web-animations-api",
+      "name": "web-animations-api",
+      "title": "Web Animations Api",
+      "description": "Web Animations API guardrails — Element.animate(), Animation object lifecycle, commitStyles, polyfill considerations",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": null,
+      "platform": "claude",
+      "command": "/web-animations-api",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/animation-design-planner/frameworks/web-animations-api/SKILL.md",
+      "mirrorKey": "web-animations-api",
+      "tags": [
+        "animations",
+        "api",
+        "base",
+        "claude",
+        "planning",
+        "web"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-animation-design-planner",
+      "name": "animation-design-planner",
+      "title": "Animation Design Planner",
+      "description": "Plan interactive UI animations before implementation with visible motion contracts, lifecycle ownership, accessibility/performance guardrails, and proof gates",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": "prototype",
+      "version": "v0.2",
+      "requiredConventions": [
+        "alignment-page"
+      ],
+      "argumentHint": "[component, interaction, animation bug, or motion brief]",
+      "platform": "claude",
+      "command": "/animation-design-planner",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/animation-design-planner/SKILL.md",
+      "mirrorKey": "animation-design-planner",
+      "tags": [
+        "animation",
+        "base",
+        "claude",
+        "design",
+        "planner",
+        "planning"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-autoresearch-prep",
+      "name": "autoresearch-prep",
+      "title": "Autoresearch Prep",
+      "description": "Scaffold a program.md for /autoresearch by auto-detecting codebase signals and interviewing for what can't be inferred",
+      "type": "planning",
+      "contextIntake": "scoped",
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": "[output-path]",
+      "platform": "claude",
+      "command": "/autoresearch-prep",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/autoresearch-prep/SKILL.md",
+      "mirrorKey": "autoresearch-prep",
+      "tags": [
+        "autoresearch",
+        "base",
+        "claude",
+        "planning",
+        "prep"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-autoresearch",
+      "name": "autoresearch",
+      "title": "Autoresearch",
+      "description": "Autonomous experiment loop — iteratively mutate code, measure a metric, keep only improvements (hill-climbing ratchet)",
+      "type": "orchestrator",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": "[path/to/program.md]",
+      "platform": "claude",
+      "command": "/autoresearch",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/autoresearch/SKILL.md",
+      "mirrorKey": "autoresearch",
+      "tags": [
+        "autoresearch",
+        "base",
+        "claude",
+        "orchestrator"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-codebase-status",
+      "name": "codebase-status",
+      "title": "Codebase Status",
+      "description": "Report what a repository is, what recent conversation history says about it, current application status, and outstanding work",
+      "type": "analysis",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.12",
+      "requiredConventions": [],
+      "argumentHint": "[optional repo path, focus, or --no-history]",
+      "platform": "claude",
+      "command": "/codebase-status",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/codebase-status/SKILL.md",
+      "mirrorKey": "codebase-status",
+      "tags": [
+        "analysis",
+        "base",
+        "claude",
+        "codebase",
+        "status"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-create-alignment-page",
+      "name": "create-alignment-page",
+      "title": "Create Alignment Page",
+      "description": "Create or amend a portable HTML alignment review page in a target repo using bundled conventions and skillpacks alignment commands",
+      "type": "ops",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.4",
+      "requiredConventions": [
+        "alignment-page"
+      ],
+      "argumentHint": "<skill-or-topic> [target artifact or repo path]",
+      "platform": "claude",
+      "command": "/create-alignment-page",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/create-alignment-page/SKILL.md",
+      "mirrorKey": "create-alignment-page",
+      "tags": [
+        "alignment",
+        "base",
+        "claude",
+        "create",
+        "ops",
+        "page"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-create-briefing-slides",
+      "name": "create-briefing-slides",
+      "title": "Create Briefing Slides",
+      "description": "Create or amend a self-contained PowerPoint-like HTML briefing slide deck for alignment pages, interrogation questions, research findings, framework/workshop artifacts, specs, reports, or documentation plans. Use when Claude should make review material more visual and navigable while preserving dense alignment/interrogation pages and source documents as linked references instead of auto-opening them.",
+      "type": "ops",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.3",
+      "requiredConventions": [
+        "briefing-slides"
+      ],
+      "argumentHint": "<topic-or-artifact> [--from alignment/page.html|interrogation/page.html|path] [--out briefing-slides/name.html]",
+      "platform": "claude",
+      "command": "/create-briefing-slides",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/create-briefing-slides/SKILL.md",
+      "mirrorKey": "create-briefing-slides",
+      "tags": [
+        "base",
+        "briefing",
+        "claude",
+        "create",
+        "ops",
+        "slides"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-fork-idea-branch",
+      "name": "fork-idea-branch",
+      "title": "Fork Idea Branch",
+      "description": "Split an idea or active research path into two or more new research product-path stubs after alignment approval; preserves the source path by default and archives it only when --archive is passed",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.1",
+      "requiredConventions": [
+        "alignment-page"
+      ],
+      "argumentHint": "[branch/product-path specs...] [--source <path-id>] [--from <skill>] [--archive] [--reuse <artifact-types>]",
+      "platform": "claude",
+      "command": "/fork-idea-branch",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/fork-idea-branch/SKILL.md",
+      "mirrorKey": "fork-idea-branch",
+      "tags": [
+        "base",
+        "branch",
+        "claude",
+        "fork",
+        "idea",
+        "planning"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-github-branch",
+      "name": "github-branch",
+      "title": "Github Branch",
+      "description": "Safely create, adopt, publish, or clean up an issue-backed non-primary Git branch without force-pushing or absorbing ambiguous work",
+      "type": "operations",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.1",
+      "requiredConventions": [],
+      "argumentHint": "<ensure|adopt|publish|cleanup|status> [issue-number] [branch-name]",
+      "platform": "claude",
+      "command": "/github-branch",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/github-branch/SKILL.md",
+      "mirrorKey": "github-branch",
+      "tags": [
+        "base",
+        "branch",
+        "claude",
+        "github",
+        "operations"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-github-issue",
+      "name": "github-issue",
+      "title": "Github Issue",
+      "description": "Safely reuse, create, update, or explicitly close the single GitHub Issue that tracks repository work",
+      "type": "operations",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.1",
+      "requiredConventions": [],
+      "argumentHint": "<ensure|update|close|status> [issue-number] [--title <title>]",
+      "platform": "claude",
+      "command": "/github-issue",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/github-issue/SKILL.md",
+      "mirrorKey": "github-issue",
+      "tags": [
+        "base",
+        "claude",
+        "github",
+        "issue",
+        "operations"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-github-pr",
+      "name": "github-pr",
+      "title": "Github Pr",
+      "description": "Safely upsert, inspect, review, or explicitly merge the pull request for an issue-backed work branch",
+      "type": "operations",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.1",
+      "requiredConventions": [],
+      "argumentHint": "<upsert|review|merge|status> [pr-number] [--draft|--ready]",
+      "platform": "claude",
+      "command": "/github-pr",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/github-pr/SKILL.md",
+      "mirrorKey": "github-pr",
+      "tags": [
+        "base",
+        "claude",
+        "github",
+        "operations"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-idea-scope-brief",
+      "name": "idea-scope-brief",
+      "title": "Idea Scope Brief",
+      "description": "Shape a rough product or project idea into a scoped brief before customer discovery, market research, specifications, UX, UI, or implementation planning",
+      "type": "planning",
+      "contextIntake": "deep",
+      "visualTier": null,
+      "version": "v0.24",
+      "requiredConventions": [
+        "alignment-page",
+        "interrogation-page"
+      ],
+      "argumentHint": "[optional rough idea, product thought, or product-path scope]",
+      "platform": "claude",
+      "command": "/idea-scope-brief",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/idea-scope-brief/SKILL.md",
+      "mirrorKey": "idea-scope-brief",
+      "tags": [
+        "base",
+        "brief",
+        "claude",
+        "idea",
+        "planning",
+        "scope"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-init-agentic-skills",
+      "name": "init-agentic-skills",
+      "title": "Init Agentic Skills",
+      "description": "Make the base agentic-skills available in a project by installing them project-local with npx skillpacks init, report and fix skill-install drift, clean up legacy user-home installs, and run guided setup for project-local domain packs. Use when Claude needs to enable base skills for a project, repair stale installs, confirm initialization status, remove old global installs, or set up and route domain packs.",
+      "type": "ops",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.12",
+      "requiredConventions": [],
+      "argumentHint": "[init|status|doctor|refresh|uninstall-global]",
+      "platform": "claude",
+      "command": "/init-agentic-skills",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/init-agentic-skills/SKILL.md",
+      "mirrorKey": "init-agentic-skills",
+      "tags": [
+        "agentic",
+        "base",
+        "claude",
+        "init",
+        "ops",
+        "skills"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-provision-agentic-config",
+      "name": "provision-agentic-config",
+      "title": "Provision Agentic Config",
+      "description": "Provision workflow orchestration and agent conventions into project CLAUDE.md and AGENTS.md",
+      "type": "ops",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.17",
+      "requiredConventions": [
+        "afps-2.0",
+        "alignment-page"
+      ],
+      "argumentHint": null,
+      "platform": "claude",
+      "command": "/provision-agentic-config",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/provision-agentic-config/SKILL.md",
+      "mirrorKey": "provision-agentic-config",
+      "tags": [
+        "agentic",
+        "base",
+        "claude",
+        "config",
+        "ops",
+        "provision"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-research-amend",
+      "name": "research-amend",
+      "title": "Research Amend",
+      "description": "Amend approved research artifacts through a bounded alignment-gated workflow",
+      "type": "analysis",
+      "contextIntake": null,
+      "visualTier": "document",
+      "version": "v0.2",
+      "requiredConventions": [
+        "alignment-page"
+      ],
+      "argumentHint": "[research path or artifact] [amendment request]",
+      "platform": "claude",
+      "command": "/research-amend",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/research-amend/SKILL.md",
+      "mirrorKey": "research-amend",
+      "tags": [
+        "amend",
+        "analysis",
+        "base",
+        "claude",
+        "research"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-claude-skills",
+      "name": "skills",
+      "title": "Skills",
+      "description": "Browse and search all available skills, grouped by workflow stage or activity type",
+      "type": "ops",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.10",
+      "requiredConventions": [],
+      "argumentHint": "[list | types | search <keyword>]",
+      "platform": "claude",
+      "command": "/skills",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/claude/skills/SKILL.md",
+      "mirrorKey": "skills",
+      "tags": [
+        "base",
+        "claude",
+        "ops",
+        "skills"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-afps-status",
+      "name": "afps-status",
+      "title": "Afps Status",
+      "description": "Summarize AFPS product-workflow progress from existing artifacts and recommend the next concrete skill command",
+      "type": "analysis",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.10",
+      "requiredConventions": [
+        "alignment-page"
+      ],
+      "argumentHint": "[optional project path, product path, or focus]",
+      "platform": "codex",
+      "command": "$afps-status",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/afps-status/SKILL.md",
+      "mirrorKey": "afps-status",
+      "tags": [
+        "afps",
+        "analysis",
+        "base",
+        "codex",
+        "status"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-css-transitions",
+      "name": "css-transitions",
+      "title": "Css Transitions",
+      "description": "CSS transitions and keyframe animation guardrails — transition/animation properties, will-change, class-based sequencing",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": null,
+      "platform": "codex",
+      "command": "$css-transitions",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/animation-design-planner/frameworks/css-transitions/SKILL.md",
+      "mirrorKey": "css-transitions",
+      "tags": [
+        "base",
+        "codex",
+        "css",
+        "planning",
+        "transitions"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-gsap",
+      "name": "gsap",
+      "title": "Gsap",
+      "description": "GSAP-specific animation guardrails — timeline composition, overwrite modes, ScrollTrigger pinning/scrub, cleanup on unmount",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": null,
+      "platform": "codex",
+      "command": "$gsap",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/animation-design-planner/frameworks/gsap/SKILL.md",
+      "mirrorKey": "gsap",
+      "tags": [
+        "base",
+        "codex",
+        "gsap",
+        "planning"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-motion-framer",
+      "name": "motion-framer",
+      "title": "Motion Framer",
+      "description": "Motion/Framer-specific implementation guardrails — AnimatePresence placement, sequencing modes, LayoutGroup, layout animation boundaries",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": null,
+      "platform": "codex",
+      "command": "$motion-framer",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/animation-design-planner/frameworks/motion-framer/SKILL.md",
+      "mirrorKey": "motion-framer",
+      "tags": [
+        "base",
+        "codex",
+        "framer",
+        "motion",
+        "planning"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-threejs",
+      "name": "threejs",
+      "title": "Threejs",
+      "description": "Three.js/R3F animation guardrails — useFrame loop, tween libraries, shader-based animation, render-loop timing",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": null,
+      "platform": "codex",
+      "command": "$threejs",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/animation-design-planner/frameworks/threejs/SKILL.md",
+      "mirrorKey": "threejs",
+      "tags": [
+        "base",
+        "codex",
+        "planning",
+        "threejs"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-web-animations-api",
+      "name": "web-animations-api",
+      "title": "Web Animations Api",
+      "description": "Web Animations API guardrails — Element.animate(), Animation object lifecycle, commitStyles, polyfill considerations",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": null,
+      "platform": "codex",
+      "command": "$web-animations-api",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/animation-design-planner/frameworks/web-animations-api/SKILL.md",
+      "mirrorKey": "web-animations-api",
+      "tags": [
+        "animations",
+        "api",
+        "base",
+        "codex",
+        "planning",
+        "web"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-animation-design-planner",
+      "name": "animation-design-planner",
+      "title": "Animation Design Planner",
+      "description": "Plan interactive UI animations before implementation with visible motion contracts, lifecycle ownership, accessibility/performance guardrails, and proof gates",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": "prototype",
+      "version": "v0.2",
+      "requiredConventions": [
+        "alignment-page"
+      ],
+      "argumentHint": "[component, interaction, animation bug, or motion brief]",
+      "platform": "codex",
+      "command": "$animation-design-planner",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/animation-design-planner/SKILL.md",
+      "mirrorKey": "animation-design-planner",
+      "tags": [
+        "animation",
+        "base",
+        "codex",
+        "design",
+        "planner",
+        "planning"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-autoresearch-prep",
+      "name": "autoresearch-prep",
+      "title": "Autoresearch Prep",
+      "description": "Scaffold a program.md for $autoresearch by auto-detecting codebase signals and interviewing for what can't be inferred",
+      "type": "planning",
+      "contextIntake": "scoped",
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": "[output-path]",
+      "platform": "codex",
+      "command": "$autoresearch-prep",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/autoresearch-prep/SKILL.md",
+      "mirrorKey": "autoresearch-prep",
+      "tags": [
+        "autoresearch",
+        "base",
+        "codex",
+        "planning",
+        "prep"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-autoresearch",
+      "name": "autoresearch",
+      "title": "Autoresearch",
+      "description": "Autonomous experiment loop — iteratively mutate code, measure a metric, keep only improvements (hill-climbing ratchet)",
+      "type": "orchestrator",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.0",
+      "requiredConventions": [],
+      "argumentHint": "[path/to/program.md]",
+      "platform": "codex",
+      "command": "$autoresearch",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/autoresearch/SKILL.md",
+      "mirrorKey": "autoresearch",
+      "tags": [
+        "autoresearch",
+        "base",
+        "codex",
+        "orchestrator"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-codebase-status",
+      "name": "codebase-status",
+      "title": "Codebase Status",
+      "description": "Report what a repository is, what recent conversation history says about it, current application status, and outstanding work",
+      "type": "analysis",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.12",
+      "requiredConventions": [],
+      "argumentHint": "[optional repo path, focus, or --no-history]",
+      "platform": "codex",
+      "command": "$codebase-status",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/codebase-status/SKILL.md",
+      "mirrorKey": "codebase-status",
+      "tags": [
+        "analysis",
+        "base",
+        "codebase",
+        "codex",
+        "status"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-create-alignment-page",
+      "name": "create-alignment-page",
+      "title": "Create Alignment Page",
+      "description": "Create or amend a portable HTML alignment review page in a target repo using bundled conventions and skillpacks alignment commands",
+      "type": "ops",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.4",
+      "requiredConventions": [
+        "alignment-page"
+      ],
+      "argumentHint": "<skill-or-topic> [target artifact or repo path]",
+      "platform": "codex",
+      "command": "$create-alignment-page",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/create-alignment-page/SKILL.md",
+      "mirrorKey": "create-alignment-page",
+      "tags": [
+        "alignment",
+        "base",
+        "codex",
+        "create",
+        "ops",
+        "page"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-create-briefing-slides",
+      "name": "create-briefing-slides",
+      "title": "Create Briefing Slides",
+      "description": "Create or amend a self-contained PowerPoint-like HTML briefing slide deck for alignment pages, interrogation questions, research findings, framework/workshop artifacts, specs, reports, or documentation plans. Use when Codex should make review material more visual and navigable while preserving dense alignment/interrogation pages and source documents as linked references instead of auto-opening them.",
+      "type": "ops",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.3",
+      "requiredConventions": [
+        "briefing-slides"
+      ],
+      "argumentHint": "<topic-or-artifact> [--from alignment/page.html|interrogation/page.html|path] [--out briefing-slides/name.html]",
+      "platform": "codex",
+      "command": "$create-briefing-slides",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/create-briefing-slides/SKILL.md",
+      "mirrorKey": "create-briefing-slides",
+      "tags": [
+        "base",
+        "briefing",
+        "codex",
+        "create",
+        "ops",
+        "slides"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-fork-idea-branch",
+      "name": "fork-idea-branch",
+      "title": "Fork Idea Branch",
+      "description": "Split an idea or active research path into two or more new research product-path stubs after alignment approval; preserves the source path by default and archives it only when --archive is passed",
+      "type": "planning",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.1",
+      "requiredConventions": [
+        "alignment-page"
+      ],
+      "argumentHint": "[branch/product-path specs...] [--source <path-id>] [--from <skill>] [--archive] [--reuse <artifact-types>]",
+      "platform": "codex",
+      "command": "$fork-idea-branch",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/fork-idea-branch/SKILL.md",
+      "mirrorKey": "fork-idea-branch",
+      "tags": [
+        "base",
+        "branch",
+        "codex",
+        "fork",
+        "idea",
+        "planning"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-github-branch",
+      "name": "github-branch",
+      "title": "Github Branch",
+      "description": "Safely create, adopt, publish, or clean up an issue-backed non-primary Git branch without force-pushing or absorbing ambiguous work",
+      "type": "operations",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.1",
+      "requiredConventions": [],
+      "argumentHint": "<ensure|adopt|publish|cleanup|status> [issue-number] [branch-name]",
+      "platform": "codex",
+      "command": "$github-branch",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/github-branch/SKILL.md",
+      "mirrorKey": "github-branch",
+      "tags": [
+        "base",
+        "branch",
+        "codex",
+        "github",
+        "operations"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-github-issue",
+      "name": "github-issue",
+      "title": "Github Issue",
+      "description": "Safely reuse, create, update, or explicitly close the single GitHub Issue that tracks repository work",
+      "type": "operations",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.1",
+      "requiredConventions": [],
+      "argumentHint": "<ensure|update|close|status> [issue-number] [--title <title>]",
+      "platform": "codex",
+      "command": "$github-issue",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/github-issue/SKILL.md",
+      "mirrorKey": "github-issue",
+      "tags": [
+        "base",
+        "codex",
+        "github",
+        "issue",
+        "operations"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-github-pr",
+      "name": "github-pr",
+      "title": "Github Pr",
+      "description": "Safely upsert, inspect, review, or explicitly merge the pull request for an issue-backed work branch",
+      "type": "operations",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.1",
+      "requiredConventions": [],
+      "argumentHint": "<upsert|review|merge|status> [pr-number] [--draft|--ready]",
+      "platform": "codex",
+      "command": "$github-pr",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/github-pr/SKILL.md",
+      "mirrorKey": "github-pr",
+      "tags": [
+        "base",
+        "codex",
+        "github",
+        "operations"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-idea-scope-brief",
+      "name": "idea-scope-brief",
+      "title": "Idea Scope Brief",
+      "description": "Shape a rough product or project idea into a scoped brief before customer discovery, market research, specifications, UX, UI, or implementation planning",
+      "type": "planning",
+      "contextIntake": "deep",
+      "visualTier": null,
+      "version": "v0.24",
+      "requiredConventions": [
+        "alignment-page",
+        "interrogation-page"
+      ],
+      "argumentHint": "[optional rough idea, product thought, or product-path scope]",
+      "platform": "codex",
+      "command": "$idea-scope-brief",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/idea-scope-brief/SKILL.md",
+      "mirrorKey": "idea-scope-brief",
+      "tags": [
+        "base",
+        "brief",
+        "codex",
+        "idea",
+        "planning",
+        "scope"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-init-agentic-skills",
+      "name": "init-agentic-skills",
+      "title": "Init Agentic Skills",
+      "description": "Make the base agentic-skills available in a project by installing them project-local with npx skillpacks init, report and fix skill-install drift, clean up legacy user-home installs, and run guided setup for project-local domain packs. Use when Codex needs to enable base skills for a project, repair stale installs, confirm initialization status, remove old global installs, or set up and route domain packs.",
+      "type": "ops",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.12",
+      "requiredConventions": [],
+      "argumentHint": "[init|status|doctor|refresh|uninstall-global]",
+      "platform": "codex",
+      "command": "$init-agentic-skills",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/init-agentic-skills/SKILL.md",
+      "mirrorKey": "init-agentic-skills",
+      "tags": [
+        "agentic",
+        "base",
+        "codex",
+        "init",
+        "ops",
+        "skills"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-provision-agentic-config",
+      "name": "provision-agentic-config",
+      "title": "Provision Agentic Config",
+      "description": "Provision workflow orchestration and agent conventions into project CLAUDE.md and AGENTS.md",
+      "type": "ops",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.18",
+      "requiredConventions": [
+        "afps-2.0",
+        "alignment-page"
+      ],
+      "argumentHint": null,
+      "platform": "codex",
+      "command": "$provision-agentic-config",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/provision-agentic-config/SKILL.md",
+      "mirrorKey": "provision-agentic-config",
+      "tags": [
+        "agentic",
+        "base",
+        "codex",
+        "config",
+        "ops",
+        "provision"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-research-amend",
+      "name": "research-amend",
+      "title": "Research Amend",
+      "description": "Amend approved research artifacts through a bounded alignment-gated workflow",
+      "type": "analysis",
+      "contextIntake": null,
+      "visualTier": "document",
+      "version": "v0.2",
+      "requiredConventions": [
+        "alignment-page"
+      ],
+      "argumentHint": "[research path or artifact] [amendment request]",
+      "platform": "codex",
+      "command": "$research-amend",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/research-amend/SKILL.md",
+      "mirrorKey": "research-amend",
+      "tags": [
+        "amend",
+        "analysis",
+        "base",
+        "codex",
+        "research"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "base-codex-skills",
+      "name": "skills",
+      "title": "Skills",
+      "description": "Browse and search all available skills, grouped by workflow stage or activity type",
+      "type": "ops",
+      "contextIntake": null,
+      "visualTier": null,
+      "version": "v0.10",
+      "requiredConventions": [],
+      "argumentHint": "[list | types | search <keyword>]",
+      "platform": "codex",
+      "command": "$skills",
+      "scope": "base",
+      "pack": null,
+      "path": "packs/base/codex/skills/SKILL.md",
+      "mirrorKey": "skills",
+      "tags": [
+        "base",
+        "codex",
+        "ops",
+        "skills"
       ],
       "benchmarkEvidence": null
     },
@@ -2106,7 +2376,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "ops",
       "contextIntake": "artifact_only",
       "visualTier": "visual",
-      "version": "v0.6",
+      "version": "v0.7",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -2135,7 +2405,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.10",
+      "version": "v0.11",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -2481,7 +2751,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "ops",
       "contextIntake": "artifact_only",
       "visualTier": "visual",
-      "version": "v0.6",
+      "version": "v0.7",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -2510,7 +2780,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.10",
+      "version": "v0.11",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -2682,9 +2952,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.11",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "claude",
@@ -2712,9 +2983,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.11",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "claude",
@@ -2742,9 +3014,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.11",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "claude",
@@ -2772,9 +3045,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.11",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "claude",
@@ -2800,9 +3074,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.27",
+      "version": "v0.29",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": "[optional: \\\"--synthesize\\\" | \\\"core\\\" | concept/category/competitors]",
       "platform": "claude",
@@ -2829,7 +3104,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -2858,7 +3133,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -2887,7 +3162,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -2916,7 +3191,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -2945,7 +3220,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -2974,7 +3249,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3002,7 +3277,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "deep",
       "visualTier": "visual",
-      "version": "v1.18",
+      "version": "v1.19",
       "requiredConventions": [
         "alignment-page",
         "interrogation-page"
@@ -3061,9 +3336,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "deep",
       "visualTier": "visual",
-      "version": "v0.10",
+      "version": "v0.12",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": "[optional: target industry or market segment]",
       "platform": "claude",
@@ -3119,7 +3395,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.12",
+      "version": "v0.13",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3148,7 +3424,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.12",
+      "version": "v0.13",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3177,7 +3453,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.12",
+      "version": "v0.13",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3206,7 +3482,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.12",
+      "version": "v0.13",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3235,7 +3511,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.12",
+      "version": "v0.13",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3264,7 +3540,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.26",
+      "version": "v0.27",
       "requiredConventions": [
         "alignment-page",
         "interrogation-page"
@@ -3323,9 +3599,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.11",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "codex",
@@ -3353,9 +3630,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.11",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "codex",
@@ -3383,9 +3661,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.11",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "codex",
@@ -3413,9 +3692,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.11",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "codex",
@@ -3441,9 +3721,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.27",
+      "version": "v0.29",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": "[optional: \\\"--synthesize\\\" | \\\"core\\\" | concept/category/competitors]",
       "platform": "codex",
@@ -3470,7 +3751,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3499,7 +3780,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3528,7 +3809,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3557,7 +3838,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3586,7 +3867,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3615,7 +3896,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3643,7 +3924,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "deep",
       "visualTier": "visual",
-      "version": "v1.18",
+      "version": "v1.19",
       "requiredConventions": [
         "alignment-page",
         "interrogation-page"
@@ -3702,9 +3983,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "deep",
       "visualTier": "visual",
-      "version": "v0.10",
+      "version": "v0.12",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": "[optional: target industry or market segment]",
       "platform": "codex",
@@ -3760,7 +4042,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.12",
+      "version": "v0.13",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3789,7 +4071,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.12",
+      "version": "v0.13",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3818,7 +4100,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.12",
+      "version": "v0.13",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3847,7 +4129,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.12",
+      "version": "v0.13",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3876,7 +4158,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.12",
+      "version": "v0.13",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -3905,7 +4187,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.26",
+      "version": "v0.27",
       "requiredConventions": [
         "alignment-page",
         "interrogation-page"
@@ -3990,7 +4272,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "debugging",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.2",
+      "version": "v0.3",
       "requiredConventions": [],
       "argumentHint": "<error, bug description, user observations, or issue URL> [--ui] [--data] [--plan]",
       "platform": "claude",
@@ -4068,7 +4350,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "debugging",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.2",
+      "version": "v0.3",
       "requiredConventions": [],
       "argumentHint": null,
       "platform": "codex",
@@ -4148,7 +4430,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "execution",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.1",
+      "version": "v0.2",
       "requiredConventions": [],
       "argumentHint": "[package names, workspace scope, or --all]",
       "platform": "claude",
@@ -4203,7 +4485,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "execution",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.1",
+      "version": "v0.2",
       "requiredConventions": [],
       "argumentHint": "[package names, workspace scope, or --all]",
       "platform": "codex",
@@ -4492,11 +4774,11 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "review",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.1",
+      "version": "v0.2",
       "requiredConventions": [
         "alignment-page"
       ],
-      "argumentHint": null,
+      "argumentHint": "[path] [--adversarial-diff] [--read-only]",
       "platform": "codex",
       "command": "$expert-review",
       "scope": "pack",
@@ -5230,7 +5512,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -5260,7 +5542,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -5289,7 +5571,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -5318,7 +5600,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -5347,7 +5629,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -5377,7 +5659,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.25",
+      "version": "v0.26",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -5580,7 +5862,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -5610,7 +5892,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -5639,7 +5921,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -5668,7 +5950,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -5697,7 +5979,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.10",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -5727,7 +6009,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.25",
+      "version": "v0.26",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -5872,9 +6154,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.8",
+      "version": "v0.9",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "claude",
@@ -5898,11 +6181,12 @@ window.SKILLS_SHOWCASE_DATA = {
       "title": "Devtool Docs Audit",
       "description": "Use only for developer-facing products; audit docs for quickstart clarity, examples, API reference, troubleshooting, and migration paths",
       "type": "review",
-      "contextIntake": "artifact_only",
+      "contextIntake": "scoped",
       "visualTier": null,
-      "version": "v0.2",
+      "version": "v0.3",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "claude",
@@ -5927,11 +6211,12 @@ window.SKILLS_SHOWCASE_DATA = {
       "title": "Devtool Dx Journey",
       "description": "Use only for developer-facing products; analyze install, quickstart, first success, debugging, and production adoption journeys",
       "type": "analysis",
-      "contextIntake": "artifact_only",
+      "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.4",
+      "version": "v0.5",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "claude",
@@ -5955,11 +6240,12 @@ window.SKILLS_SHOWCASE_DATA = {
       "title": "Devtool Integration Map",
       "description": "Use only for developer-facing products; map integrations, ecosystems, setup surfaces, and compatibility constraints",
       "type": "analysis",
-      "contextIntake": "artifact_only",
+      "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.4",
+      "version": "v0.5",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "claude",
@@ -5986,9 +6272,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.8",
+      "version": "v0.9",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "claude",
@@ -6014,9 +6301,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.8",
+      "version": "v0.9",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "claude",
@@ -6042,9 +6330,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.8",
+      "version": "v0.9",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "claude",
@@ -6069,11 +6358,12 @@ window.SKILLS_SHOWCASE_DATA = {
       "title": "Devtool Workflow",
       "description": "Use only for developer-facing tools, libraries, SDKs, CLIs, APIs, and infrastructure products",
       "type": "planning",
-      "contextIntake": "artifact_only",
+      "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.3",
+      "version": "v0.4",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "claude",
@@ -6099,9 +6389,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.8",
+      "version": "v0.9",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "codex",
@@ -6125,11 +6416,12 @@ window.SKILLS_SHOWCASE_DATA = {
       "title": "Devtool Docs Audit",
       "description": "Use only for developer-facing products; audit docs for quickstart clarity, examples, API reference, troubleshooting, and migration paths",
       "type": "review",
-      "contextIntake": "artifact_only",
+      "contextIntake": "scoped",
       "visualTier": null,
-      "version": "v0.2",
+      "version": "v0.3",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "codex",
@@ -6154,11 +6446,12 @@ window.SKILLS_SHOWCASE_DATA = {
       "title": "Devtool Dx Journey",
       "description": "Use only for developer-facing products; analyze install, quickstart, first success, debugging, and production adoption journeys",
       "type": "analysis",
-      "contextIntake": "artifact_only",
+      "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.4",
+      "version": "v0.5",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "codex",
@@ -6182,11 +6475,12 @@ window.SKILLS_SHOWCASE_DATA = {
       "title": "Devtool Integration Map",
       "description": "Use only for developer-facing products; map integrations, ecosystems, setup surfaces, and compatibility constraints",
       "type": "analysis",
-      "contextIntake": "artifact_only",
+      "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.4",
+      "version": "v0.5",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "codex",
@@ -6213,9 +6507,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.8",
+      "version": "v0.9",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "codex",
@@ -6241,9 +6536,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.8",
+      "version": "v0.9",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "codex",
@@ -6269,9 +6565,10 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.8",
+      "version": "v0.9",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "codex",
@@ -6296,11 +6593,12 @@ window.SKILLS_SHOWCASE_DATA = {
       "title": "Devtool Workflow",
       "description": "Use only for developer-facing tools, libraries, SDKs, CLIs, APIs, and infrastructure products",
       "type": "planning",
-      "contextIntake": "artifact_only",
+      "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.3",
+      "version": "v0.4",
       "requiredConventions": [
-        "alignment-page"
+        "alignment-page",
+        "interrogation-page"
       ],
       "argumentHint": null,
       "platform": "codex",
@@ -6326,7 +6624,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.0",
+      "version": "v0.1",
       "requiredConventions": [],
       "argumentHint": "[audit|fix] [skills|tasks|docs|codex|all]",
       "platform": "claude",
@@ -6438,7 +6736,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "execution",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.6",
+      "version": "v0.7",
       "requiredConventions": [],
       "argumentHint": "[--phase]",
       "platform": "claude",
@@ -6464,10 +6762,8 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "shipping",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
-      "requiredConventions": [
-        "social-ledger"
-      ],
+      "version": "v0.15",
+      "requiredConventions": [],
       "argumentHint": "[--no-deploy] [--save-conversation] [--save-all-conversations]",
       "platform": "claude",
       "command": "/ship-end",
@@ -6493,7 +6789,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "shipping",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
+      "version": "v0.12",
       "requiredConventions": [],
       "argumentHint": "[--no-plan] [--no-deploy] [--save-conversation] [--save-all-conversations]",
       "platform": "claude",
@@ -6519,7 +6815,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "execution",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.5",
+      "version": "v0.8",
       "requiredConventions": [],
       "argumentHint": "[--phase] [--execute-approved]",
       "platform": "codex",
@@ -6545,10 +6841,8 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "shipping",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.9",
-      "requiredConventions": [
-        "social-ledger"
-      ],
+      "version": "v0.17",
+      "requiredConventions": [],
       "argumentHint": "[--no-deploy] [--save-conversation] [--save-all-conversations]",
       "platform": "codex",
       "command": "$ship-end",
@@ -6574,7 +6868,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "shipping",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.10",
+      "version": "v0.15",
       "requiredConventions": [],
       "argumentHint": "[--no-plan] [--no-deploy] [--save-conversation] [--save-all-conversations]",
       "platform": "codex",
@@ -7256,7 +7550,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "shipping",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.1",
+      "version": "v0.2",
       "requiredConventions": [],
       "argumentHint": null,
       "platform": "claude",
@@ -7311,7 +7605,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "shipping",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.1",
+      "version": "v0.2",
       "requiredConventions": [],
       "argumentHint": null,
       "platform": "codex",
@@ -7392,7 +7686,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": null,
       "visualTier": "prototype",
-      "version": "v0.5",
+      "version": "v0.6",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -7447,7 +7741,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": null,
       "visualTier": "prototype",
-      "version": "v0.5",
+      "version": "v0.6",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -7880,7 +8174,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.2",
+      "version": "v0.3",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -8018,7 +8312,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "ops",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.3",
+      "version": "v0.4",
       "requiredConventions": [],
       "argumentHint": null,
       "platform": "claude",
@@ -8044,7 +8338,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "ops",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.0",
+      "version": "v0.1",
       "requiredConventions": [],
       "argumentHint": null,
       "platform": "claude",
@@ -8126,7 +8420,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "ops",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.3",
+      "version": "v0.4",
       "requiredConventions": [],
       "argumentHint": null,
       "platform": "codex",
@@ -8152,7 +8446,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "ops",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.0",
+      "version": "v0.1",
       "requiredConventions": [],
       "argumentHint": null,
       "platform": "codex",
@@ -8167,6 +8461,36 @@ window.SKILLS_SHOWCASE_DATA = {
         "ord",
         "pack",
         "traction"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "pack-product-design-claude-brainstorm-inspirations",
+      "name": "brainstorm-inspirations",
+      "title": "Brainstorm Inspirations",
+      "description": "Survey and compare possible product-design inspirations for current design-tree flows, surfaces, UX branches, UI direction, visual language, and product class",
+      "type": "research",
+      "contextIntake": "scoped",
+      "visualTier": "document",
+      "version": "v0.4",
+      "requiredConventions": [
+        "alignment-page",
+        "design-tree-loop"
+      ],
+      "argumentHint": "[optional: topic, surface, product class, UX branch, or design question]",
+      "platform": "claude",
+      "command": "/brainstorm-inspirations",
+      "scope": "pack",
+      "pack": "product-design",
+      "path": "packs/product-design/claude/brainstorm-inspirations/SKILL.md",
+      "mirrorKey": "brainstorm-inspirations",
+      "tags": [
+        "brainstorm",
+        "claude",
+        "inspirations",
+        "pack",
+        "product-design",
+        "research"
       ],
       "benchmarkEvidence": null
     },
@@ -8207,7 +8531,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "execution",
       "contextIntake": "scoped",
       "visualTier": "prototype",
-      "version": "v0.2",
+      "version": "v0.5",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop"
@@ -8237,7 +8561,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": null,
       "visualTier": "prototype",
-      "version": "v0.18",
+      "version": "v0.22",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop",
@@ -8257,90 +8581,6 @@ window.SKILLS_SHOWCASE_DATA = {
         "planning",
         "product-design",
         "prototypes"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "pack-product-design-claude-consolidate-variations",
-      "name": "consolidate-variations",
-      "title": "Consolidate Variations",
-      "description": "Deprecated compatibility alias for consolidate-prototypes; use the primary prototype-consolidation skill instead",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": "[optional: topic, page, or path to prototype branches]",
-      "platform": "claude",
-      "command": "/consolidate-variations",
-      "scope": "pack",
-      "pack": "product-design",
-      "path": "packs/product-design/claude/consolidate-variations/SKILL.md",
-      "mirrorKey": "consolidate-variations",
-      "tags": [
-        "claude",
-        "consolidate",
-        "pack",
-        "planning",
-        "product-design",
-        "variations"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "pack-product-design-claude-create-ui-experiment",
-      "name": "create-ui-experiment",
-      "title": "Create Ui Experiment",
-      "description": "Deprecated compatibility alias for build-ui-screens; use the primary visual UI screen builder instead",
-      "type": "execution",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": "[approved-ui-experiment]",
-      "platform": "claude",
-      "command": "/create-ui-experiment",
-      "scope": "pack",
-      "pack": "product-design",
-      "path": "packs/product-design/claude/create-ui-experiment/SKILL.md",
-      "mirrorKey": "create-ui-experiment",
-      "tags": [
-        "claude",
-        "create",
-        "execution",
-        "experiment",
-        "pack",
-        "product-design"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "pack-product-design-claude-design-inspirations",
-      "name": "design-inspirations",
-      "title": "Design Inspirations",
-      "description": "Gather UI/UX design inspiration once via web research — named patterns, interaction/layout conventions, component-library references, and annotated links — into a durable cited brief that feeds the prototype-phase design skills",
-      "type": "research",
-      "contextIntake": "scoped",
-      "visualTier": "document",
-      "version": "v0.3",
-      "requiredConventions": [
-        "alignment-page",
-        "design-tree-loop"
-      ],
-      "argumentHint": "[optional: surface, product class, or reference products]",
-      "platform": "claude",
-      "command": "/design-inspirations",
-      "scope": "pack",
-      "pack": "product-design",
-      "path": "packs/product-design/claude/design-inspirations/SKILL.md",
-      "mirrorKey": "design-inspirations",
-      "tags": [
-        "claude",
-        "design",
-        "inspirations",
-        "pack",
-        "product-design",
-        "research"
       ],
       "benchmarkEvidence": null
     },
@@ -8410,7 +8650,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "deep",
       "visualTier": null,
-      "version": "v0.7",
+      "version": "v0.8",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -8469,7 +8709,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "execution",
       "contextIntake": null,
       "visualTier": "prototype",
-      "version": "v0.21",
+      "version": "v0.25",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop"
@@ -8492,32 +8732,6 @@ window.SKILLS_SHOWCASE_DATA = {
       "benchmarkEvidence": null
     },
     {
-      "id": "pack-product-design-claude-prototype",
-      "name": "prototype",
-      "title": "Prototype",
-      "description": "Deprecated compatibility alias for logic-wiring; use the primary clickable/state-backed wiring skill instead",
-      "type": "execution",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": "[optional: topic, --variant N]",
-      "platform": "claude",
-      "command": "/prototype",
-      "scope": "pack",
-      "pack": "product-design",
-      "path": "packs/product-design/claude/prototype/SKILL.md",
-      "mirrorKey": "prototype",
-      "tags": [
-        "claude",
-        "execution",
-        "pack",
-        "product-design",
-        "prototype"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
       "id": "pack-product-design-claude-spec-interview",
       "name": "spec-interview",
       "title": "Spec Interview",
@@ -8525,7 +8739,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "deep",
       "visualTier": null,
-      "version": "v0.18",
+      "version": "v0.19",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop",
@@ -8556,7 +8770,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.10",
+      "version": "v0.12",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop",
@@ -8580,6 +8794,36 @@ window.SKILLS_SHOWCASE_DATA = {
       "benchmarkEvidence": null
     },
     {
+      "id": "pack-product-design-claude-take-inspiration",
+      "name": "take-inspiration",
+      "title": "Take Inspiration",
+      "description": "Study one specific product or reference through an approved lens, synthesize it against the current design tree, and recommend owner-routed design actions",
+      "type": "research",
+      "contextIntake": "interview",
+      "visualTier": "document",
+      "version": "v0.0",
+      "requiredConventions": [
+        "alignment-page",
+        "design-tree-loop"
+      ],
+      "argumentHint": "<reference product/site/app/pattern> [optional: topic, surface, or lens]",
+      "platform": "claude",
+      "command": "/take-inspiration",
+      "scope": "pack",
+      "pack": "product-design",
+      "path": "packs/product-design/claude/take-inspiration/SKILL.md",
+      "mirrorKey": "take-inspiration",
+      "tags": [
+        "claude",
+        "inspiration",
+        "pack",
+        "product-design",
+        "research",
+        "take"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
       "id": "pack-product-design-claude-ui-interview",
       "name": "ui-interview",
       "title": "Ui Interview",
@@ -8587,7 +8831,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "deep",
       "visualTier": "prototype",
-      "version": "v0.29",
+      "version": "v0.32",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop",
@@ -8617,7 +8861,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "deep",
       "visualTier": "prototype",
-      "version": "v1.8",
+      "version": "v1.9",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop",
@@ -8649,7 +8893,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "scoped",
       "visualTier": "prototype",
-      "version": "v0.30",
+      "version": "v0.33",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop",
@@ -8668,6 +8912,36 @@ window.SKILLS_SHOWCASE_DATA = {
         "planning",
         "product-design",
         "variations"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "pack-product-design-codex-brainstorm-inspirations",
+      "name": "brainstorm-inspirations",
+      "title": "Brainstorm Inspirations",
+      "description": "Survey and compare possible product-design inspirations for current design-tree flows, surfaces, UX branches, UI direction, visual language, and product class",
+      "type": "research",
+      "contextIntake": "scoped",
+      "visualTier": "document",
+      "version": "v0.4",
+      "requiredConventions": [
+        "alignment-page",
+        "design-tree-loop"
+      ],
+      "argumentHint": "[optional: topic, surface, product class, UX branch, or design question]",
+      "platform": "codex",
+      "command": "$brainstorm-inspirations",
+      "scope": "pack",
+      "pack": "product-design",
+      "path": "packs/product-design/codex/brainstorm-inspirations/SKILL.md",
+      "mirrorKey": "brainstorm-inspirations",
+      "tags": [
+        "brainstorm",
+        "codex",
+        "inspirations",
+        "pack",
+        "product-design",
+        "research"
       ],
       "benchmarkEvidence": null
     },
@@ -8708,7 +8982,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "execution",
       "contextIntake": "scoped",
       "visualTier": "prototype",
-      "version": "v0.2",
+      "version": "v0.5",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop"
@@ -8738,7 +9012,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": null,
       "visualTier": "prototype",
-      "version": "v0.18",
+      "version": "v0.22",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop",
@@ -8758,90 +9032,6 @@ window.SKILLS_SHOWCASE_DATA = {
         "planning",
         "product-design",
         "prototypes"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "pack-product-design-codex-consolidate-variations",
-      "name": "consolidate-variations",
-      "title": "Consolidate Variations",
-      "description": "Deprecated compatibility alias for consolidate-prototypes; use the primary prototype-consolidation skill instead",
-      "type": "planning",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": "[optional: topic, page, or path to prototype branches]",
-      "platform": "codex",
-      "command": "$consolidate-variations",
-      "scope": "pack",
-      "pack": "product-design",
-      "path": "packs/product-design/codex/consolidate-variations/SKILL.md",
-      "mirrorKey": "consolidate-variations",
-      "tags": [
-        "codex",
-        "consolidate",
-        "pack",
-        "planning",
-        "product-design",
-        "variations"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "pack-product-design-codex-create-ui-experiment",
-      "name": "create-ui-experiment",
-      "title": "Create Ui Experiment",
-      "description": "Deprecated compatibility alias for build-ui-screens; use the primary visual UI screen builder instead",
-      "type": "execution",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": "[approved-ui-experiment]",
-      "platform": "codex",
-      "command": "$create-ui-experiment",
-      "scope": "pack",
-      "pack": "product-design",
-      "path": "packs/product-design/codex/create-ui-experiment/SKILL.md",
-      "mirrorKey": "create-ui-experiment",
-      "tags": [
-        "codex",
-        "create",
-        "execution",
-        "experiment",
-        "pack",
-        "product-design"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "pack-product-design-codex-design-inspirations",
-      "name": "design-inspirations",
-      "title": "Design Inspirations",
-      "description": "Gather UI/UX design inspiration once via web research — named patterns, interaction/layout conventions, component-library references, and annotated links — into a durable cited brief that feeds the prototype-phase design skills",
-      "type": "research",
-      "contextIntake": "scoped",
-      "visualTier": "document",
-      "version": "v0.3",
-      "requiredConventions": [
-        "alignment-page",
-        "design-tree-loop"
-      ],
-      "argumentHint": "[optional: surface, product class, or reference products]",
-      "platform": "codex",
-      "command": "$design-inspirations",
-      "scope": "pack",
-      "pack": "product-design",
-      "path": "packs/product-design/codex/design-inspirations/SKILL.md",
-      "mirrorKey": "design-inspirations",
-      "tags": [
-        "codex",
-        "design",
-        "inspirations",
-        "pack",
-        "product-design",
-        "research"
       ],
       "benchmarkEvidence": null
     },
@@ -8911,7 +9101,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "deep",
       "visualTier": null,
-      "version": "v0.7",
+      "version": "v0.8",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -8970,7 +9160,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "execution",
       "contextIntake": null,
       "visualTier": "prototype",
-      "version": "v0.21",
+      "version": "v0.25",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop"
@@ -8993,32 +9183,6 @@ window.SKILLS_SHOWCASE_DATA = {
       "benchmarkEvidence": null
     },
     {
-      "id": "pack-product-design-codex-prototype",
-      "name": "prototype",
-      "title": "Prototype",
-      "description": "Deprecated compatibility alias for logic-wiring; use the primary clickable/state-backed wiring skill instead",
-      "type": "execution",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.0",
-      "requiredConventions": [],
-      "argumentHint": "[optional: topic, --variant N]",
-      "platform": "codex",
-      "command": "$prototype",
-      "scope": "pack",
-      "pack": "product-design",
-      "path": "packs/product-design/codex/prototype/SKILL.md",
-      "mirrorKey": "prototype",
-      "tags": [
-        "codex",
-        "execution",
-        "pack",
-        "product-design",
-        "prototype"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
       "id": "pack-product-design-codex-spec-interview",
       "name": "spec-interview",
       "title": "Spec Interview",
@@ -9026,7 +9190,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "deep",
       "visualTier": null,
-      "version": "v0.18",
+      "version": "v0.19",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop",
@@ -9057,7 +9221,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "scoped",
       "visualTier": "visual",
-      "version": "v0.10",
+      "version": "v0.13",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop",
@@ -9081,6 +9245,36 @@ window.SKILLS_SHOWCASE_DATA = {
       "benchmarkEvidence": null
     },
     {
+      "id": "pack-product-design-codex-take-inspiration",
+      "name": "take-inspiration",
+      "title": "Take Inspiration",
+      "description": "Study one specific product or reference through an approved lens, synthesize it against the current design tree, and recommend owner-routed design actions",
+      "type": "research",
+      "contextIntake": "interview",
+      "visualTier": "document",
+      "version": "v0.0",
+      "requiredConventions": [
+        "alignment-page",
+        "design-tree-loop"
+      ],
+      "argumentHint": "<reference product/site/app/pattern> [optional: topic, surface, or lens]",
+      "platform": "codex",
+      "command": "$take-inspiration",
+      "scope": "pack",
+      "pack": "product-design",
+      "path": "packs/product-design/codex/take-inspiration/SKILL.md",
+      "mirrorKey": "take-inspiration",
+      "tags": [
+        "codex",
+        "inspiration",
+        "pack",
+        "product-design",
+        "research",
+        "take"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
       "id": "pack-product-design-codex-ui-interview",
       "name": "ui-interview",
       "title": "Ui Interview",
@@ -9088,7 +9282,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "deep",
       "visualTier": "prototype",
-      "version": "v0.29",
+      "version": "v0.32",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop",
@@ -9118,7 +9312,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "deep",
       "visualTier": "prototype",
-      "version": "v1.8",
+      "version": "v1.9",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop",
@@ -9150,7 +9344,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "scoped",
       "visualTier": "prototype",
-      "version": "v0.30",
+      "version": "v0.34",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop",
@@ -9208,7 +9402,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.14",
+      "version": "v0.17",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop"
@@ -9265,7 +9459,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.14",
+      "version": "v0.17",
       "requiredConventions": [
         "alignment-page",
         "design-tree-loop"
@@ -9383,7 +9577,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "orchestration",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.1",
+      "version": "v0.2",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -9497,7 +9691,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "ops",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.2",
+      "version": "v0.3",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -9580,7 +9774,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "ops",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.2",
+      "version": "v0.3",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -9945,7 +10139,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "execution",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.2",
+      "version": "v0.3",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -9974,7 +10168,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "execution",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.2",
+      "version": "v0.3",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -10003,7 +10197,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.19",
+      "version": "v0.20",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -10032,7 +10226,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.19",
+      "version": "v0.20",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -10061,7 +10255,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": "artifact_only",
       "visualTier": "visual",
-      "version": "v0.7",
+      "version": "v0.8",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -10090,7 +10284,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.2",
+      "version": "v0.3",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -10120,7 +10314,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.7",
+      "version": "v0.11",
       "requiredConventions": [],
       "argumentHint": "[session id/file, repo path, skill name/path, correction text, or issue description]",
       "platform": "claude",
@@ -10147,7 +10341,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": "artifact_only",
       "visualTier": "visual",
-      "version": "v0.7",
+      "version": "v0.8",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -10176,7 +10370,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.2",
+      "version": "v0.3",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -10206,7 +10400,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.7",
+      "version": "v0.11",
       "requiredConventions": [],
       "argumentHint": "[session id/file, repo path, skill name/path, correction text, or issue description]",
       "platform": "codex",
@@ -10222,34 +10416,6 @@ window.SKILLS_SHOWCASE_DATA = {
         "session",
         "session-analytics",
         "triage"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "pack-skill-dev-claude-create-agentic-skill",
-      "name": "create-agentic-skill",
-      "title": "Create Agentic Skill",
-      "description": "Create or update a repo-managed skill inside this agentic-skills checkout under base/claude and optionally base/codex, then validate, commit, and push it",
-      "type": "execution",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.4",
-      "requiredConventions": [],
-      "argumentHint": "<skill-name> [description] [--claude-only|--codex-only|--mirror]",
-      "platform": "claude",
-      "command": "/create-agentic-skill",
-      "scope": "pack",
-      "pack": "skill-dev",
-      "path": "packs/skill-dev/claude/create-agentic-skill/SKILL.md",
-      "mirrorKey": "create-agentic-skill",
-      "tags": [
-        "agentic",
-        "claude",
-        "create",
-        "execution",
-        "pack",
-        "skill",
-        "skill-dev"
       ],
       "benchmarkEvidence": null
     },
@@ -10289,7 +10455,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "deep",
       "visualTier": null,
-      "version": "v0.2",
+      "version": "v0.3",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -10305,64 +10471,6 @@ window.SKILLS_SHOWCASE_DATA = {
         "interview",
         "pack",
         "planning",
-        "skill",
-        "skill-dev"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "pack-skill-dev-claude-targeted-skill-builder",
-      "name": "targeted-skill-builder",
-      "title": "Targeted Skill Builder",
-      "description": "Build or update one specific skill from a concrete workflow gap, correction, or repeated bad recommendation",
-      "type": "execution",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.5",
-      "requiredConventions": [
-        "alignment-page"
-      ],
-      "argumentHint": "[workflow gap, correction, skill name, or capability request]",
-      "platform": "claude",
-      "command": "/targeted-skill-builder",
-      "scope": "pack",
-      "pack": "skill-dev",
-      "path": "packs/skill-dev/claude/targeted-skill-builder/SKILL.md",
-      "mirrorKey": "targeted-skill-builder",
-      "tags": [
-        "builder",
-        "claude",
-        "execution",
-        "pack",
-        "skill",
-        "skill-dev",
-        "targeted"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "pack-skill-dev-codex-create-agentic-skill",
-      "name": "create-agentic-skill",
-      "title": "Create Agentic Skill",
-      "description": "Create or update a repo-managed skill inside this agentic-skills checkout under base/codex and optionally base/claude, then validate, commit, and push it",
-      "type": "execution",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.4",
-      "requiredConventions": [],
-      "argumentHint": "<skill-name> [description] [--codex-only|--claude-only|--mirror]",
-      "platform": "codex",
-      "command": "$create-agentic-skill",
-      "scope": "pack",
-      "pack": "skill-dev",
-      "path": "packs/skill-dev/codex/create-agentic-skill/SKILL.md",
-      "mirrorKey": "create-agentic-skill",
-      "tags": [
-        "agentic",
-        "codex",
-        "create",
-        "execution",
-        "pack",
         "skill",
         "skill-dev"
       ],
@@ -10404,7 +10512,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "planning",
       "contextIntake": "deep",
       "visualTier": null,
-      "version": "v0.2",
+      "version": "v0.3",
       "requiredConventions": [
         "alignment-page"
       ],
@@ -10422,36 +10530,6 @@ window.SKILLS_SHOWCASE_DATA = {
         "planning",
         "skill",
         "skill-dev"
-      ],
-      "benchmarkEvidence": null
-    },
-    {
-      "id": "pack-skill-dev-codex-targeted-skill-builder",
-      "name": "targeted-skill-builder",
-      "title": "Targeted Skill Builder",
-      "description": "Build or update one specific skill from a concrete workflow gap, correction, or repeated bad recommendation",
-      "type": "execution",
-      "contextIntake": null,
-      "visualTier": null,
-      "version": "v0.5",
-      "requiredConventions": [
-        "alignment-page"
-      ],
-      "argumentHint": "[workflow gap, correction, skill name, or capability request]",
-      "platform": "codex",
-      "command": "$targeted-skill-builder",
-      "scope": "pack",
-      "pack": "skill-dev",
-      "path": "packs/skill-dev/codex/targeted-skill-builder/SKILL.md",
-      "mirrorKey": "targeted-skill-builder",
-      "tags": [
-        "builder",
-        "codex",
-        "execution",
-        "pack",
-        "skill",
-        "skill-dev",
-        "targeted"
       ],
       "benchmarkEvidence": null
     },
@@ -10631,7 +10709,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "ops",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.0",
+      "version": "v0.1",
       "requiredConventions": [],
       "argumentHint": null,
       "platform": "claude",
@@ -10657,7 +10735,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "ops",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.0",
+      "version": "v0.1",
       "requiredConventions": [],
       "argumentHint": null,
       "platform": "claude",
@@ -10683,7 +10761,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "analysis",
       "contextIntake": "scoped",
       "visualTier": null,
-      "version": "v0.0",
+      "version": "v0.1",
       "requiredConventions": [],
       "argumentHint": null,
       "platform": "codex",
@@ -10737,7 +10815,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "ops",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.0",
+      "version": "v0.1",
       "requiredConventions": [],
       "argumentHint": null,
       "platform": "codex",
@@ -10763,7 +10841,7 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "ops",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.0",
+      "version": "v0.1",
       "requiredConventions": [],
       "argumentHint": null,
       "platform": "codex",
@@ -11024,9 +11102,9 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.6",
+      "version": "v0.7",
       "requiredConventions": [
-        "alignment-page"
+        "afps-2.0"
       ],
       "argumentHint": "<video URL | video ID | script/outline path | channel slug> [--mode audit|draft|template] [--series <name>] [--compare-channel <slug>]",
       "platform": "claude",
@@ -11039,6 +11117,35 @@ window.SKILLS_SHOWCASE_DATA = {
         "claude",
         "description",
         "optimizer",
+        "pack",
+        "research",
+        "youtube",
+        "youtube-ops"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "pack-youtube-ops-claude-youtube-meta-research",
+      "name": "youtube-meta-research",
+      "title": "Youtube Meta Research",
+      "description": "Research the current public YouTube meta around a channel handle or URL, including peer and adjacent surfaces, breakout/outlier videos, search observations, topic/packaging/format patterns, and differentiated exploit/avoid/counter-position recommendations. Use for prompts like current YouTube meta, what is working now, find opportunities for @channel, breakout patterns, or what this channel should exploit or avoid.",
+      "type": "research",
+      "contextIntake": "artifact_only",
+      "visualTier": "visual",
+      "version": "v0.1",
+      "requiredConventions": [
+        "alignment-page"
+      ],
+      "argumentHint": "<channel URL or @handle> [--count N] [--peer-limit N] [--query-limit N] [--window 30|90|180|365]",
+      "platform": "claude",
+      "command": "/youtube-meta-research",
+      "scope": "pack",
+      "pack": "youtube-ops",
+      "path": "packs/youtube-ops/claude/youtube-meta-research/SKILL.md",
+      "mirrorKey": "youtube-meta-research",
+      "tags": [
+        "claude",
+        "meta",
         "pack",
         "research",
         "youtube",
@@ -11143,9 +11250,9 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.6",
+      "version": "v0.7",
       "requiredConventions": [
-        "alignment-page"
+        "afps-2.0"
       ],
       "argumentHint": "<channel slug or handle> [--peer <channel>...] [--count N]",
       "platform": "claude",
@@ -11229,15 +11336,15 @@ window.SKILLS_SHOWCASE_DATA = {
       "id": "pack-youtube-ops-claude-youtube-video-prelaunch-audit",
       "name": "youtube-video-prelaunch-audit",
       "title": "Youtube Video Prelaunch Audit",
-      "description": "Audit unlisted or pre-release YouTube videos before public launch for edit readiness, polish, YouTube Test and Compare title/thumbnail launch sets, description, chapters, publish settings, launch timing, URL record capture, and social cross-sharing strategy",
+      "description": "Audit unlisted or pre-release YouTube videos before public launch for edit readiness, polish, generation of three upload-ready YouTube Test and Compare title/thumbnail pairs, description, chapters, publish settings, launch timing, URL record capture, and social cross-sharing strategy",
       "type": "research",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.4",
+      "version": "v0.6",
       "requiredConventions": [
-        "alignment-page"
+        "afps-2.0"
       ],
-      "argumentHint": "<unlisted video URL or ID> [--script <path>] [--thumbnail <path-or-url>] [--launch-date YYYY-MM-DD] [--social <platforms>] [--compare-channel <slug>]",
+      "argumentHint": "<unlisted video URL or ID> [--script <path>] [--thumbnail <path-or-url>] [--thumbnail-asset <path-or-url>]... [--launch-date YYYY-MM-DD] [--social <platforms>] [--compare-channel <slug>]",
       "platform": "claude",
       "command": "/youtube-video-prelaunch-audit",
       "scope": "pack",
@@ -11264,9 +11371,9 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "router",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.3",
+      "version": "v0.4",
       "requiredConventions": [],
-      "argumentHint": "[natural language] | --health <channel> | --concept \\\"<idea>\\\" [--channel <slug>] | --launch <unlisted-video-url> | --intel <video-urls...> | --status",
+      "argumentHint": "[natural language] | --health <channel> | --concept \\\"<idea>\\\" [--channel <slug>] | --launch <unlisted-video-url> | --intel <video-urls...> | --meta <channel> | --status",
       "platform": "claude",
       "command": "/youtube",
       "scope": "pack",
@@ -11467,9 +11574,9 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.6",
+      "version": "v0.7",
       "requiredConventions": [
-        "alignment-page"
+        "afps-2.0"
       ],
       "argumentHint": "<video URL | video ID | script/outline path | channel slug> [--mode audit|draft|template] [--series <name>] [--compare-channel <slug>]",
       "platform": "codex",
@@ -11482,6 +11589,35 @@ window.SKILLS_SHOWCASE_DATA = {
         "codex",
         "description",
         "optimizer",
+        "pack",
+        "research",
+        "youtube",
+        "youtube-ops"
+      ],
+      "benchmarkEvidence": null
+    },
+    {
+      "id": "pack-youtube-ops-codex-youtube-meta-research",
+      "name": "youtube-meta-research",
+      "title": "Youtube Meta Research",
+      "description": "Research the current public YouTube meta around a channel handle or URL, including peer and adjacent surfaces, breakout/outlier videos, search observations, topic/packaging/format patterns, and differentiated exploit/avoid/counter-position recommendations. Use for prompts like current YouTube meta, what is working now, find opportunities for @channel, breakout patterns, or what this channel should exploit or avoid.",
+      "type": "research",
+      "contextIntake": "artifact_only",
+      "visualTier": "visual",
+      "version": "v0.1",
+      "requiredConventions": [
+        "alignment-page"
+      ],
+      "argumentHint": "<channel URL or @handle> [--count N] [--peer-limit N] [--query-limit N] [--window 30|90|180|365]",
+      "platform": "codex",
+      "command": "$youtube-meta-research",
+      "scope": "pack",
+      "pack": "youtube-ops",
+      "path": "packs/youtube-ops/codex/youtube-meta-research/SKILL.md",
+      "mirrorKey": "youtube-meta-research",
+      "tags": [
+        "codex",
+        "meta",
         "pack",
         "research",
         "youtube",
@@ -11586,9 +11722,9 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "research",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.6",
+      "version": "v0.7",
       "requiredConventions": [
-        "alignment-page"
+        "afps-2.0"
       ],
       "argumentHint": "<channel slug or handle> [--peer <channel>...] [--count N]",
       "platform": "codex",
@@ -11672,15 +11808,15 @@ window.SKILLS_SHOWCASE_DATA = {
       "id": "pack-youtube-ops-codex-youtube-video-prelaunch-audit",
       "name": "youtube-video-prelaunch-audit",
       "title": "Youtube Video Prelaunch Audit",
-      "description": "Audit unlisted or pre-release YouTube videos before public launch for edit readiness, polish, YouTube Test and Compare title/thumbnail launch sets, description, chapters, publish settings, launch timing, URL record capture, and social cross-sharing strategy",
+      "description": "Audit unlisted or pre-release YouTube videos before public launch for edit readiness, polish, generation of three upload-ready YouTube Test and Compare title/thumbnail pairs, description, chapters, publish settings, launch timing, URL record capture, and social cross-sharing strategy",
       "type": "research",
       "contextIntake": "artifact_only",
       "visualTier": null,
-      "version": "v0.4",
+      "version": "v0.6",
       "requiredConventions": [
-        "alignment-page"
+        "afps-2.0"
       ],
-      "argumentHint": "<unlisted video URL or ID> [--script <path>] [--thumbnail <path-or-url>] [--launch-date YYYY-MM-DD] [--social <platforms>] [--compare-channel <slug>]",
+      "argumentHint": "<unlisted video URL or ID> [--script <path>] [--thumbnail <path-or-url>] [--thumbnail-asset <path-or-url>]... [--launch-date YYYY-MM-DD] [--social <platforms>] [--compare-channel <slug>]",
       "platform": "codex",
       "command": "$youtube-video-prelaunch-audit",
       "scope": "pack",
@@ -11707,9 +11843,9 @@ window.SKILLS_SHOWCASE_DATA = {
       "type": "router",
       "contextIntake": null,
       "visualTier": null,
-      "version": "v0.3",
+      "version": "v0.4",
       "requiredConventions": [],
-      "argumentHint": "[natural language] | --health <channel> | --concept \\\"<idea>\\\" [--channel <slug>] | --launch <unlisted-video-url> | --intel <video-urls...> | --status",
+      "argumentHint": "[natural language] | --health <channel> | --concept \\\"<idea>\\\" [--channel <slug>] | --launch <unlisted-video-url> | --intel <video-urls...> | --meta <channel> | --status",
       "platform": "codex",
       "command": "$youtube",
       "scope": "pack",
@@ -11780,14 +11916,6 @@ window.SKILLS_SHOWCASE_DATA = {
       ],
       "skillCount": 4,
       "path": "packs/alignment-page-admin/PACK.md"
-    },
-    {
-      "name": "business-app",
-      "title": "Business App Compatibility Pack",
-      "description": null,
-      "platforms": [],
-      "skillCount": 0,
-      "path": "packs/business-app/PACK.md"
     },
     {
       "name": "business-growth",
@@ -11889,14 +12017,6 @@ window.SKILLS_SHOWCASE_DATA = {
       "path": "packs/creator-foundation/PACK.md"
     },
     {
-      "name": "creator-media",
-      "title": "Creator Media Compatibility Pack",
-      "description": null,
-      "platforms": [],
-      "skillCount": 0,
-      "path": "packs/creator-media/PACK.md"
-    },
-    {
       "name": "customer-lifecycle",
       "title": "Customer Lifecycle Pack",
       "description": null,
@@ -11909,14 +12029,14 @@ window.SKILLS_SHOWCASE_DATA = {
     },
     {
       "name": "devtool",
-      "title": "Devtool",
+      "title": "Devtool Pack",
       "description": null,
       "platforms": [
         "claude",
         "codex"
       ],
       "skillCount": 16,
-      "path": null
+      "path": "packs/devtool/PACK.md"
     },
     {
       "name": "docs-health",
@@ -12035,7 +12155,7 @@ window.SKILLS_SHOWCASE_DATA = {
         "claude",
         "codex"
       ],
-      "skillCount": 34,
+      "skillCount": 30,
       "path": "packs/product-design/PACK.md"
     },
     {
@@ -12134,7 +12254,7 @@ window.SKILLS_SHOWCASE_DATA = {
         "claude",
         "codex"
       ],
-      "skillCount": 8,
+      "skillCount": 4,
       "path": "packs/skill-dev/PACK.md"
     },
     {
@@ -12178,7 +12298,7 @@ window.SKILLS_SHOWCASE_DATA = {
         "claude",
         "codex"
       ],
-      "skillCount": 30,
+      "skillCount": 32,
       "path": "packs/youtube-ops/PACK.md"
     }
   ],
@@ -12446,6 +12566,16 @@ window.SKILLS_SHOWCASE_DATA = {
           "suggestedCardIds": [
             "pack-ord-claude-ord-ship"
           ]
+        },
+        {
+          "key": "traction",
+          "name": "Traction",
+          "suggested_card_ids": [
+            "pack-ord-claude-ord-traction"
+          ],
+          "suggestedCardIds": [
+            "pack-ord-claude-ord-traction"
+          ]
         }
       ]
     },
@@ -12483,6 +12613,16 @@ window.SKILLS_SHOWCASE_DATA = {
           ],
           "suggestedCardIds": [
             "pack-vard-claude-vard-ship"
+          ]
+        },
+        {
+          "key": "traction",
+          "name": "Traction",
+          "suggested_card_ids": [
+            "pack-vard-claude-vard-traction"
+          ],
+          "suggestedCardIds": [
+            "pack-vard-claude-vard-traction"
           ]
         }
       ]

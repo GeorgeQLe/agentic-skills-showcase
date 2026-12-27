@@ -1,9 +1,9 @@
 {
   "schema_version": "skills-catalog.v1",
-  "source_commit": "b7c0775bc8b3b87e53942e589ede3eb428065b47",
-  "generated_at": "2026-06-29T17:15:46.720Z",
-  "source_fingerprint": "057a4d184b9970a70e4f898941971c2ea2d23354aa4e253cfa3786f5c60714e1",
-  "source_count": 453,
+  "source_commit": "ef2b510648d2e2ab82b09fc037d27e3c3d4249b6",
+  "generated_at": "2026-08-23T04:07:36.550Z",
+  "source_fingerprint": "1b82bd3db4761b62fe6cadb172d9c46100fbe44b04aef1b0bd9c2d3974f08caa",
+  "source_count": 459,
   "exports": {
     "catalog": "exports/skills-catalog/v1/catalog.json",
     "proof": "exports/skills-catalog/v1/proof.json",
@@ -11,7 +11,7 @@
   },
   "package": {
     "name": "skillpacks",
-    "version": "0.1.17",
+    "version": "0.1.22-experimental.6",
     "license": "MIT",
     "repository": {
       "type": "git",
@@ -24,11 +24,12 @@
     "schema_version": 1,
     "package": {
       "name": "skillpacks",
-      "version": "0.1.17"
+      "version": "0.1.22-experimental.6",
+      "release_lane": "canary"
     },
-    "source_fingerprint": "802bbc58f8529f3ff7e725306ba5717e7efa0aaba080341819d491efc421ff08",
-    "skill_count": 411,
-    "pack_count": 42,
+    "source_fingerprint": "6b75388031d069c7d94626cbbdc0556b3ccce3740fb00a8873b7c1f451fe5f16",
+    "skill_count": 415,
+    "pack_count": 40,
     "deck_count": 5,
     "deck_names": [
       "business-afps",
