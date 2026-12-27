@@ -2,7 +2,6 @@
 
 import { execFileSync } from "node:child_process";
 import {
-  cpSync,
   existsSync,
   mkdirSync,
   mkdtempSync,
@@ -22,7 +21,11 @@ const manifestFile = "manifest.json";
 const schemaVersion = "skills-catalog.v1";
 
 const skillsRepoUrl = process.env.SKILLS_REPO_URL || "https://github.com/GeorgeQLe/agentic-skills.git";
-const skillsRepoRef = process.env.SKILLS_REPO_REF || "master";
+const skillsRepoRef = process.env.SKILLS_REPO_REF || "395fff47f6dc46e1ea0c6cb3dddfc96daac98da1";
+const check = process.argv[2] === "--check";
+if (process.argv.length > (check ? 3 : 2)) {
+  throw new Error("Usage: node scripts/import-skills-catalog.mjs [--check]");
+}
 const outputJsonDir = path.join(repoRoot, "public/assets/skills-catalog/v1");
 const skillsDataPath = path.join(repoRoot, "public/assets/skills-data.js");
 const proofDataPath = path.join(repoRoot, "public/assets/github-proof-data.js");
@@ -31,13 +34,24 @@ function readJson(filePath) {
   return JSON.parse(readFileSync(filePath, "utf8"));
 }
 
+function emit(filePath, content) {
+  if (!check) {
+    writeFileSync(filePath, content);
+    return;
+  }
+  if (!existsSync(filePath) || !readFileSync(filePath).equals(Buffer.from(content))) {
+    console.error("Missing or stale:", path.relative(repoRoot, filePath));
+    process.exitCode = 1;
+  }
+}
+
 function writeJson(filePath, data) {
-  writeFileSync(filePath, `${JSON.stringify(data, null, 2)}\n`);
+  emit(filePath, `${JSON.stringify(data, null, 2)}\n`);
 }
 
 function writeJsGlobal(filePath, globalName, data) {
   const body = JSON.stringify(data, null, 2);
-  writeFileSync(filePath, `window.${globalName} = ${body};\n`);
+  emit(filePath, `window.${globalName} = ${body};\n`);
 }
 
 function isLocalDirectory(value) {
@@ -62,18 +76,12 @@ function checkoutSource() {
 
   const tmp = mkdtempSync(path.join(os.tmpdir(), "agentic-skills-catalog-"));
   try {
-    try {
-      git(["clone", "--quiet", "--depth", "1", "--branch", skillsRepoRef, skillsRepoUrl, tmp]);
-    } catch {
-      rmSync(tmp, { recursive: true, force: true });
-      const fullTmp = mkdtempSync(path.join(os.tmpdir(), "agentic-skills-catalog-"));
-      git(["clone", "--quiet", skillsRepoUrl, fullTmp]);
-      git(["-C", fullTmp, "checkout", "--quiet", skillsRepoRef]);
-      return {
-        root: fullTmp,
-        cleanup: () => rmSync(fullTmp, { recursive: true, force: true })
-      };
-    }
+    git(["init", "--quiet", tmp]);
+    const origin = isLocalDirectory(skillsRepoUrl) ? path.resolve(skillsRepoUrl) : skillsRepoUrl;
+    git(["-C", tmp, "remote", "add", "origin", origin]);
+    git(["-C", tmp, "fetch", "--quiet", "--depth=1", "--filter=blob:none", "origin", skillsRepoRef]);
+    git(["-C", tmp, "checkout", "FETCH_HEAD", "--",
+      ...[catalogFile, proofFile, manifestFile].map(file => exportRelativeDir + "/" + file)]);
 
     return {
       root: tmp,
@@ -165,10 +173,15 @@ function main() {
     requireSchema(catalogFile, catalog);
     requireSchema(proofFile, proof);
     requireSchema(manifestFile, manifest);
+    for (const key of ["source_commit", "source_fingerprint"]) {
+      if (!catalog[key] || proof[key] !== catalog[key] || manifest[key] !== catalog[key]) {
+        throw new Error("Inconsistent export " + key);
+      }
+    }
 
-    mkdirSync(outputJsonDir, { recursive: true });
+    if (!check) mkdirSync(outputJsonDir, { recursive: true });
     for (const file of [catalogFile, proofFile, manifestFile]) {
-      cpSync(path.join(sourceExportDir, file), path.join(outputJsonDir, file));
+      emit(path.join(outputJsonDir, file), readFileSync(path.join(sourceExportDir, file)));
     }
 
     writeJsGlobal(skillsDataPath, "SKILLS_SHOWCASE_DATA", buildShowcaseData(catalog, manifest));
@@ -184,7 +197,7 @@ function main() {
       source_export_dir: exportRelativeDir
     });
 
-    console.log(`Imported ${catalog.skill_count} skills from ${skillsRepoUrl} @ ${skillsRepoRef}`);
+    if (!process.exitCode) console.log(`${check ? "Verified" : "Imported"} ${catalog.skill_count} skills from ${skillsRepoUrl} @ ${skillsRepoRef}`);
   } finally {
     source.cleanup();
   }

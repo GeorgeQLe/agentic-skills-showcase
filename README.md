@@ -9,19 +9,26 @@ Public site for `gskillpacks.com`: an interactive skill packs catalog for `agent
 - Product meaning: the packs of skills, workflows, and proof surfaces for the `agentic-skills` library.
 - Naming rule: use **gSkillPacks** in public UI and documentation. Use `agentic-skills` only when referring to the underlying open-source repository or package family.
 
-## Local Development
+## Local development
+
+Use Node.js 24 and pnpm 10.22.0 to reproduce the local checks. The catalog is committed, so browsing the library does not require a fresh import or access to the newsletter database.
 
 ```bash
-pnpm dev
+pnpm install --frozen-lockfile
+pnpm dev --hostname 127.0.0.1
 ```
 
-## Build
+Open [the local site](http://127.0.0.1:3000). Use a separate test database for newsletter integration work.
+
+## Verify a change
 
 ```bash
-pnpm build
+pnpm check
+pnpm exec playwright install chromium
+pnpm test:e2e --workers=2
 ```
 
-Produces the gSkillPacks site build for the configured deployment target.
+The first command runs TypeScript, Vitest and the production build. Install Chromium once per Playwright version. The browser tests start their own development server on port 3101. Run them after the build so that the two Next processes do not share output.
 
 ## Data Freshness
 
@@ -33,16 +40,17 @@ The source of truth is the versioned export contract in the public `agentic-skil
 - `exports/skills-catalog/v1/proof.json`
 - `exports/skills-catalog/v1/manifest.json`
 
-To regenerate and validate from this repository root:
+Run `pnpm validate:data` to compare all six files with the public export. This needs Git and network access. Missing or changed files produce a nonzero exit without altering the checkout.
+
+The importer defaults to the public GitHub repository and a pinned commit in [the import script](scripts/import-skills-catalog.mjs). It checks out only the three export files. To adopt another revision, change the default SHA there, then run the following commands and review the generated diff.
 
 ```bash
-SKILLS_REPO_URL=https://github.com/GeorgeQLe/agentic-skills.git SKILLS_REPO_REF=<tag-or-sha> pnpm generate:data
-SKILLS_REPO_URL=https://github.com/GeorgeQLe/agentic-skills.git SKILLS_REPO_REF=<tag-or-sha> pnpm validate:data
+pnpm generate:data
+pnpm validate:data
+git diff --stat -- public/assets
 ```
 
-`SKILLS_REPO_URL` defaults to `https://github.com/GeorgeQLe/agentic-skills.git` and `SKILLS_REPO_REF` defaults to `master`. Release and deployment updates should pin a tag or commit SHA.
-
-The importer lives at `scripts/import-skills-catalog.mjs`. It never reads the internal `agentic-skills` source tree directly; it only consumes `exports/skills-catalog/v1`.
+For a one-off import, set `SKILLS_REPO_URL` and `SKILLS_REPO_REF` consistently for generation and validation. The source ref identifies the repository revision containing the export. The export's source commit may be earlier. Keep local paths and `WORKTREE` imports out of committed assets.
 
 ## Deployment
 
